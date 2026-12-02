@@ -16,9 +16,15 @@ from bs4 import BeautifulSoup
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
 from scraper import canon, normalizar, parsear_tablas
-from fefi_selector import ZONAS, panel_validado, fixture_block, resultados_block, tablas_selector, direcciones_selector, libres_selector
+from fefi_selector import (ZONAS, menu_vistas, panel_validado, fixture_block, resultados_block,
+                           tablas_selector, direcciones_selector, libres_selector)
+from fefi_calendario import MESES, calendario_block
+from fefi_directorio import DIRECTORIO_VERIFICADO, directorio_publicado
 
-MESES = dict(zip(['enero','febrero','marzo','abril','mayo','junio','julio','agosto','septiembre','octubre','noviembre','diciembre'], range(1,13)))
+
+MENU_FINAL_2026 = frozenset({
+    'fechas-apertura', 'tablas-apertura', 'fechas-clausura', 'tablas-clausura', 'tabla-anual',
+})
 
 
 def read(path, default=None):
@@ -176,23 +182,41 @@ def parse_zone(key, cfg, torneo):
         raise FuenteInvalida('El selector revisado corresponde exclusivamente a 2026')
     base = f"https://fefi.com.ar/{torneo['anio']}-torneo-anual-baby-futbol/"
     sources = {}
-    panels = {}
-    for view in ['fixture-clausura','fechas-clausura','tablas-clausura','direcciones']:
-        url = base+'?'+urlencode({'zona':ZONAS[key][0],'vista':view})
-        soup = BeautifulSoup(fetch(url),'html.parser')
-        validar_canonical(soup,url)
-        panels[view] = panel_validado(soup,key,view)
-        sources[view] = url
-    url = sources['direcciones']
-    fx = fixture(fixture_block(panels['fixture-clausura']),cfg,torneo)
-    res,pending = resultados(resultados_block(panels['fechas-clausura'],cfg,fx),cfg,fx,torneo)
-    tabla = tablas_selector(panels['tablas-clausura'],cfg['categorias'])
+
+    def cargar(vista):
+        url = base + '?' + urlencode({'zona': ZONAS[key][0], 'vista': vista})
+        soup = BeautifulSoup(fetch(url), 'html.parser')
+        validar_canonical(soup, url)
+        panel = panel_validado(soup, key, vista)
+        sources[vista] = url
+        return panel, menu_vistas(soup.select_one('.fefit'), vista)
+
+    fechas, menu = cargar('fechas-clausura')
+    tablas, menu_tablas = cargar('tablas-clausura')
+    if menu != menu_tablas:
+        raise FuenteInvalida(f'{key}: resultados y tablas anuncian distintas vistas')
+
+    if menu == MENU_FINAL_2026:
+        publicado = read(ROOT / f'data/{key}/fixture.json')
+        calendario = calendario_block(fechas, cfg, publicado, torneo['id'])
+        clubs = directorio_publicado(ROOT, key, torneo['id'])
+    else:
+        if menu is not None and not {'fixture-clausura', 'direcciones'} <= menu:
+            raise FuenteInvalida(f'{key}: menú de vistas desconocido o incompleto')
+        fixture_panel, menu_fixture = cargar('fixture-clausura')
+        directory_panel, menu_directorio = cargar('direcciones')
+        if menu_fixture != menu or menu_directorio != menu:
+            raise FuenteInvalida(f'{key}: fixture o directorio con menú distinto')
+        calendario = fixture_block(fixture_panel)
+        clubs = direcciones_selector(directory_panel, sources['direcciones'])
+    fx = fixture(calendario, cfg, torneo)
+    res,pending = resultados(resultados_block(fechas,cfg,fx),cfg,fx,torneo)
+    tabla = tablas_selector(tablas,cfg['categorias'])
     for name, group in [('general',tabla['general']), *tabla['categorias'].items()]:
         names = [canon(r['equipo']) for r in group]
         if not 14 <= len(group) <= 16 or len(names) != len(set(names)) or canon(cfg['equipo']) not in names:
             raise ValueError(f'{key}: tabla incompleta/duplicada {name}')
     tabla['torneo'] = torneo['id']
-    clubs = direcciones_selector(panels['direcciones'],url)
     names = [canon(c['nombre']) for c in clubs]
     if not 14 <= len(clubs) <= 16 or len(set(names)) != len(names):
         raise ValueError('Directorio incompleto')
@@ -203,7 +227,10 @@ def parse_zone(key, cfg, torneo):
     own = next(r for r in tabla['general'] if canon(r['equipo']) == canon(cfg['equipo']))
     report = {'zona':cfg['zona'],'fuente':sources['fechas-clausura'],'vistas':sources,'fechas':len(fx),'resultados':len(res['general']),
               'posicion':own.get('posicion',tabla['general'].index(own)+1),'puntos':own['pts'],'sin_resultado_publicado':pending,
-              'libres_confirmados':libres_selector(panels['fechas-clausura'],cfg)}
+              'libres_confirmados':libres_selector(fechas,cfg)}
+    if menu == MENU_FINAL_2026:
+        report['fuente_fixture'] = sources['fechas-clausura']
+        report['directorio'] = {'estado': 'conservado', 'verificado': DIRECTORIO_VERIFICADO}
     return key,fx,res,tabla,clubs,report
 
 

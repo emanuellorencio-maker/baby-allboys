@@ -23,12 +23,35 @@ def texto(node):
     return normalizar(node.get_text(' ', strip=True))
 
 
+def menu_vistas(root, vista):
+    """Identificar el menú tanto en escritorio como en el selector móvil."""
+    tabs = root.select('.fefit-vistas')
+    selectors = root.select('.fefit-vistas-sel')
+    if not tabs and not selectors:
+        # Sin menú explícito, solo se admite la lectura original de cuatro vistas.
+        return None
+    buttons = unico(root, '.fefit-vistas').select('button[data-vista]')
+    options = unico(unico(root, '.fefit-vistas-sel'), 'select').select('option')
+    names = [b['data-vista'] for b in buttons]
+    if (not names or len(set(names)) != len(names)
+            or sorted(names) != sorted(o.get('value', '') for o in options)
+            or [b['data-vista'] for b in buttons if b.get('aria-selected') == 'true'] != [vista]
+            or [o.get('value') for o in options if o.has_attr('selected')] != [vista]):
+        raise ValueError(f'Menú FEFI ambiguo o contradictorio: {vista}')
+    return frozenset(names)
+
+
+def nombre_equipo(node):
+    # Separadores invisibles observados en las etiquetas de club del selector.
+    return texto(node).replace('\u200b', '').replace('\u2060', '').strip()
+
+
 def panel_validado(soup, key, vista):
     root = unico(soup, '.fefit')
     selected = unico(root, '.fefit-zonas__select option[selected]')
     slug, nombre = ZONAS[key]
     if (selected.get('data-slug') != slug or selected.get('data-nombre') != nombre
-            or selected.get('value') != root.get('data-zona')
+            or not selected.get('value') or selected['value'] != root.get('data-zona')
             or texto(unico(root, '.fefit-titulo__zona')) != nombre
             or root.get('data-vista') != vista
             or json.loads(root.get('data-config', '{}')).get('torneo') != 1):
@@ -81,7 +104,7 @@ def resultados_block(panel, cfg, fx):
             body = table.select('tbody tr')
             if len(body) != 2:
                 raise ValueError('Resultado sin dos equipos')
-            teams = [texto(unico(row, 'th.fefit-res__eq')) for row in body]
+            teams = [nombre_equipo(unico(row, 'th.fefit-res__eq')) for row in body]
             if canon(cfg['equipo']) not in map(canon, teams):
                 continue
             own_matches += 1
@@ -125,6 +148,7 @@ def tablas_selector(panel, cats):
             cells = [texto(c) for c in row.find_all(['td','th'], recursive=False)]
             if len(cells)!=7 or not all(v.isdigit() for v in cells[2:]):
                 raise ValueError('Fila de posiciones incompleta')
+            cells[1] = nombre_equipo(unico(row, '.fefit-pos__eq'))
             rank_cell = unico(row, '.fefit-pos__n')
             tied = re.fullmatch(r'Empatado en el puesto (\d+)', rank_cell.get('title', ''))
             rank = int(cells[0]) if cells[0].isdigit() else int(tied[1]) if tied else None

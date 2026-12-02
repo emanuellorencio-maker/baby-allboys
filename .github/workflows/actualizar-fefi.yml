@@ -26,6 +26,10 @@ jobs:
           python scripts/test_clausura.py
           python scripts/test_table_regression.py
           python scripts/test_correccion_20261113.py
+          python scripts/test_reprogramaciones.py
+          python scripts/test_fefi_calendario.py
+          python scripts/test_fefi_directorio.py
+          python scripts/test_fefi_fin_clausura.py
           python scripts/actualizar_clausura.py
       - name: Publicar únicamente datos deportivos
         run: |

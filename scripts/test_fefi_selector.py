@@ -61,6 +61,20 @@ class SelectorTests(unittest.TestCase):
                         self.assertEqual(fx[1]['visitante'],'NUEVA CHICAGO')
                         self.assertIn('NUEVA CHICAGO',[c['nombre'] for c in clubs])
 
+    def test_nombres_publicados_sin_separadores_invisibles(self):
+        torneo = u.read(u.ROOT / 'data/torneo.json')
+        club = torneo['tiras']['i']['equipo']
+        def con_separadores(url):
+            html = offline(url)
+            if 'vista=fechas-clausura' in url or 'vista=tablas-clausura' in url:
+                return html.replace(club, club + '\u2060\u200b')
+            return html
+        with patch.object(u, 'fetch', side_effect=con_separadores):
+            _, _, res, tabla, _, _ = u.parse_zone('i', torneo['tiras']['i'], torneo)
+        self.assertIn(club, [r['equipo'] for r in tabla['general']])
+        partido = res['general']['F1'][0]
+        self.assertIn(club, (partido['local'], partido['visitante']))
+
     def test_identidad_de_selector_y_query_estrictas(self):
         url='https://fefi.com.ar/2026-torneo-anual-baby-futbol/?zona=d&vista=fechas-clausura'
         for wrong in [url.replace('zona=d','zona=i'),url.replace('fechas-clausura','fechas-apertura'),url+'&zona=i']:

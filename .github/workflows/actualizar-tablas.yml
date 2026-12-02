@@ -13,7 +13,14 @@ jobs:
         with:
           python-version: "3.12"
       - run: pip install beautifulsoup4==4.14.3
-      - run: python scripts/test_clausura.py
+      - run: |
+          python scripts/test_clausura.py
+          python scripts/test_table_regression.py
+          python scripts/test_correccion_20261113.py
+          python scripts/test_reprogramaciones.py
+          python scripts/test_fefi_calendario.py
+          python scripts/test_fefi_directorio.py
+          python scripts/test_fefi_fin_clausura.py
       - run: node scripts/test-navigation.js
       - run: node scripts/test-result-status.js
       - run: python scripts/actualizar_clausura.py --check
