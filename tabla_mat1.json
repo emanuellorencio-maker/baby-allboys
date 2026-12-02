@@ -2,138 +2,138 @@
   "general": [
     {
       "posicion": 1,
-      "equipo": "LOS CUERVOS",
-      "pj": 70,
-      "g": 55,
-      "e": 1,
-      "p": 14,
-      "pts": 181
-    },
-    {
-      "posicion": 2,
       "equipo": "PLATENSE BLANCO",
-      "pj": 65,
-      "g": 53,
+      "pj": 75,
+      "g": 62,
       "e": 4,
-      "p": 8,
-      "pts": 175
+      "p": 9,
+      "pts": 203
     },
     {
       "posicion": 2,
+      "equipo": "LOS CUERVOS",
+      "pj": 75,
+      "g": 58,
+      "e": 1,
+      "p": 16,
+      "pts": 192
+    },
+    {
+      "posicion": 3,
       "equipo": "A. A. A. J.",
-      "pj": 70,
-      "g": 50,
+      "pj": 75,
+      "g": 54,
       "e": 5,
-      "p": 15,
-      "pts": 175
+      "p": 16,
+      "pts": 188
     },
     {
       "posicion": 4,
-      "equipo": "VILLA LURO NORTE",
-      "pj": 65,
-      "g": 47,
-      "e": 6,
-      "p": 12,
-      "pts": 165
+      "equipo": "ESTRELLA DE BOEDO",
+      "pj": 75,
+      "g": 50,
+      "e": 5,
+      "p": 20,
+      "pts": 180
     },
     {
       "posicion": 5,
-      "equipo": "CLUB LA PATERNAL",
+      "equipo": "VILLA LURO NORTE",
       "pj": 70,
-      "g": 39,
+      "g": 49,
       "e": 6,
-      "p": 24,
-      "pts": 153
+      "p": 15,
+      "pts": 174
     },
     {
       "posicion": 6,
-      "equipo": "ESTRELLA DE BOEDO",
-      "pj": 60,
-      "g": 37,
-      "e": 4,
-      "p": 19,
-      "pts": 138
+      "equipo": "CLUB LA PATERNAL",
+      "pj": 75,
+      "g": 42,
+      "e": 7,
+      "p": 25,
+      "pts": 165
     },
     {
       "posicion": 7,
       "equipo": "NUEVA CHICAGO",
-      "pj": 65,
-      "g": 33,
-      "e": 6,
-      "p": 26,
-      "pts": 137
+      "pj": 75,
+      "g": 37,
+      "e": 7,
+      "p": 31,
+      "pts": 156
     },
     {
-      "posicion": 7,
+      "posicion": 8,
       "equipo": "C. A. VIRGEN DEL CARMEN",
-      "pj": 70,
-      "g": 31,
+      "pj": 75,
+      "g": 35,
       "e": 5,
-      "p": 34,
-      "pts": 137
+      "p": 35,
+      "pts": 150
+    },
+    {
+      "posicion": 9,
+      "equipo": "C. S. y D. PAMPERO",
+      "pj": 75,
+      "g": 31,
+      "e": 4,
+      "p": 40,
+      "pts": 141
     },
     {
       "posicion": 9,
       "equipo": "LOS ALBOS",
-      "pj": 70,
-      "g": 29,
-      "e": 5,
-      "p": 36,
-      "pts": 133
-    },
-    {
-      "posicion": 10,
-      "equipo": "FLORES CLUB",
-      "pj": 70,
-      "g": 26,
-      "e": 3,
-      "p": 41,
-      "pts": 125
+      "pj": 75,
+      "g": 30,
+      "e": 6,
+      "p": 39,
+      "pts": 141
     },
     {
       "posicion": 11,
       "equipo": "CLUB AT. LUGANO",
-      "pj": 60,
-      "g": 30,
+      "pj": 65,
+      "g": 32,
       "e": 5,
-      "p": 24,
-      "pts": 124
+      "p": 27,
+      "pts": 133
     },
     {
       "posicion": 12,
-      "equipo": "C. S. y D. PAMPERO",
-      "pj": 60,
-      "g": 25,
-      "e": 4,
-      "p": 31,
-      "pts": 114
+      "equipo": "FLORES CLUB",
+      "pj": 75,
+      "g": 27,
+      "e": 3,
+      "p": 43,
+      "pts": 130
     },
     {
       "posicion": 13,
       "equipo": "CLUB PACIFICO",
-      "pj": 70,
-      "g": 16,
+      "pj": 75,
+      "g": 21,
       "e": 6,
       "p": 48,
-      "pts": 108
+      "pts": 123
     },
     {
       "posicion": 14,
       "equipo": "VILLA HERMINIA",
-      "pj": 55,
+      "pj": 75,
       "g": 11,
       "e": 1,
-      "p": 43,
-      "pts": 78
+      "p": 61,
+      "pts": 96
     },
     {
       "posicion": 15,
       "equipo": "EST. PORTEÑO ROJO",
-      "pj": 60,
-      "g": 10,
+      "pj": 70,
+      "g": 16,
       "e": 5,
-      "p": 34,
-      "pts": 74
+      "p": 37,
+      "pts": 95
     }
   ],
   "categorias": {
@@ -141,516 +141,534 @@
       {
         "posicion": 1,
         "equipo": "LOS CUERVOS",
-        "pj": 14,
-        "g": 13,
+        "pj": 15,
+        "g": 14,
         "e": 0,
         "p": 1,
-        "pts": 40
+        "pts": 43
       },
       {
         "posicion": 2,
-        "equipo": "CLUB LA PATERNAL",
-        "pj": 14,
-        "g": 10,
-        "e": 2,
-        "p": 2,
-        "pts": 36
+        "equipo": "ESTRELLA DE BOEDO",
+        "pj": 15,
+        "g": 13,
+        "e": 1,
+        "p": 1,
+        "pts": 42
       },
       {
         "posicion": 3,
-        "equipo": "VILLA LURO NORTE",
-        "pj": 13,
-        "g": 9,
-        "e": 3,
-        "p": 1,
-        "pts": 34
-      },
-      {
-        "posicion": 4,
-        "equipo": "ESTRELLA DE BOEDO",
-        "pj": 12,
-        "g": 10,
-        "e": 1,
-        "p": 1,
-        "pts": 33
+        "equipo": "CLUB LA PATERNAL",
+        "pj": 15,
+        "g": 11,
+        "e": 2,
+        "p": 2,
+        "pts": 39
       },
       {
         "posicion": 4,
         "equipo": "A. A. A. J.",
-        "pj": 14,
-        "g": 9,
+        "pj": 15,
+        "g": 10,
         "e": 1,
         "p": 4,
-        "pts": 33
+        "pts": 36
+      },
+      {
+        "posicion": 5,
+        "equipo": "VILLA LURO NORTE",
+        "pj": 14,
+        "g": 9,
+        "e": 3,
+        "p": 2,
+        "pts": 35
       },
       {
         "posicion": 6,
         "equipo": "PLATENSE BLANCO",
-        "pj": 13,
-        "g": 7,
+        "pj": 15,
+        "g": 8,
         "e": 3,
-        "p": 3,
-        "pts": 30
+        "p": 4,
+        "pts": 34
       },
       {
         "posicion": 7,
         "equipo": "CLUB AT. LUGANO",
-        "pj": 12,
-        "g": 7,
+        "pj": 13,
+        "g": 8,
         "e": 2,
         "p": 3,
-        "pts": 28
+        "pts": 31
       },
       {
-        "posicion": 8,
-        "equipo": "LOS ALBOS",
-        "pj": 14,
-        "g": 5,
-        "e": 2,
+        "posicion": 7,
+        "equipo": "C. S. y D. PAMPERO",
+        "pj": 15,
+        "g": 8,
+        "e": 0,
         "p": 7,
-        "pts": 26
+        "pts": 31
       },
       {
         "posicion": 9,
         "equipo": "CLUB PACIFICO",
-        "pj": 14,
-        "g": 5,
+        "pj": 15,
+        "g": 6,
         "e": 1,
         "p": 8,
-        "pts": 25
+        "pts": 28
       },
       {
         "posicion": 9,
         "equipo": "C. A. VIRGEN DEL CARMEN",
-        "pj": 14,
-        "g": 5,
+        "pj": 15,
+        "g": 6,
         "e": 1,
         "p": 8,
-        "pts": 25
+        "pts": 28
       },
       {
         "posicion": 11,
-        "equipo": "C. S. y D. PAMPERO",
-        "pj": 12,
-        "g": 6,
-        "e": 0,
-        "p": 6,
-        "pts": 24
+        "equipo": "LOS ALBOS",
+        "pj": 15,
+        "g": 5,
+        "e": 2,
+        "p": 8,
+        "pts": 27
       },
       {
         "posicion": 12,
         "equipo": "FLORES CLUB",
-        "pj": 14,
+        "pj": 15,
         "g": 4,
         "e": 1,
-        "p": 9,
-        "pts": 23
+        "p": 10,
+        "pts": 24
       },
       {
         "posicion": 13,
         "equipo": "NUEVA CHICAGO",
-        "pj": 13,
+        "pj": 15,
         "g": 2,
         "e": 1,
-        "p": 10,
-        "pts": 18
+        "p": 12,
+        "pts": 20
       },
       {
         "posicion": 14,
         "equipo": "VILLA HERMINIA",
-        "pj": 11,
+        "pj": 15,
         "g": 3,
         "e": 0,
-        "p": 8,
-        "pts": 17
+        "p": 10,
+        "pts": 19
       },
       {
         "posicion": 15,
         "equipo": "EST. PORTEÑO ROJO",
-        "pj": 12,
-        "g": 1,
+        "pj": 14,
+        "g": 2,
         "e": 0,
         "p": 0,
-        "pts": 3
+        "pts": 6
       }
     ],
     "2014/15": [
       {
         "posicion": 1,
         "equipo": "PLATENSE BLANCO",
-        "pj": 13,
-        "g": 12,
+        "pj": 15,
+        "g": 14,
         "e": 0,
         "p": 1,
-        "pts": 37
+        "pts": 43
       },
       {
-        "posicion": 1,
+        "posicion": 2,
         "equipo": "LOS CUERVOS",
-        "pj": 14,
-        "g": 11,
+        "pj": 15,
+        "g": 12,
         "e": 1,
         "p": 2,
-        "pts": 37
+        "pts": 40
       },
       {
-        "posicion": 1,
+        "posicion": 3,
         "equipo": "A. A. A. J.",
-        "pj": 14,
+        "pj": 15,
         "g": 10,
         "e": 3,
-        "p": 1,
-        "pts": 37
+        "p": 2,
+        "pts": 38
       },
       {
         "posicion": 4,
+        "equipo": "NUEVA CHICAGO",
+        "pj": 15,
+        "g": 7,
+        "e": 5,
+        "p": 3,
+        "pts": 34
+      },
+      {
+        "posicion": 5,
         "equipo": "C. A. VIRGEN DEL CARMEN",
-        "pj": 14,
-        "g": 7,
+        "pj": 15,
+        "g": 8,
         "e": 2,
         "p": 5,
-        "pts": 30
-      },
-      {
-        "posicion": 4,
-        "equipo": "FLORES CLUB",
-        "pj": 14,
-        "g": 7,
-        "e": 2,
-        "p": 5,
-        "pts": 30
+        "pts": 33
       },
       {
         "posicion": 6,
-        "equipo": "NUEVA CHICAGO",
-        "pj": 13,
-        "g": 6,
-        "e": 4,
-        "p": 3,
-        "pts": 29
+        "equipo": "ESTRELLA DE BOEDO",
+        "pj": 15,
+        "g": 8,
+        "e": 1,
+        "p": 6,
+        "pts": 32
       },
       {
         "posicion": 7,
-        "equipo": "CLUB AT. LUGANO",
-        "pj": 12,
+        "equipo": "FLORES CLUB",
+        "pj": 15,
         "g": 7,
         "e": 2,
-        "p": 3,
-        "pts": 28
+        "p": 6,
+        "pts": 31
       },
       {
         "posicion": 8,
         "equipo": "CLUB PACIFICO",
-        "pj": 14,
-        "g": 6,
+        "pj": 15,
+        "g": 7,
         "e": 1,
         "p": 7,
+        "pts": 30
+      },
+      {
+        "posicion": 9,
+        "equipo": "CLUB AT. LUGANO",
+        "pj": 13,
+        "g": 7,
+        "e": 2,
+        "p": 4,
+        "pts": 29
+      },
+      {
+        "posicion": 10,
+        "equipo": "CLUB LA PATERNAL",
+        "pj": 15,
+        "g": 5,
+        "e": 2,
+        "p": 8,
         "pts": 27
       },
       {
-        "posicion": 9,
-        "equipo": "CLUB LA PATERNAL",
+        "posicion": 10,
+        "equipo": "VILLA LURO NORTE",
         "pj": 14,
         "g": 5,
-        "e": 2,
-        "p": 7,
-        "pts": 26
-      },
-      {
-        "posicion": 9,
-        "equipo": "VILLA LURO NORTE",
-        "pj": 13,
-        "g": 5,
         "e": 3,
-        "p": 5,
-        "pts": 26
-      },
-      {
-        "posicion": 11,
-        "equipo": "ESTRELLA DE BOEDO",
-        "pj": 12,
-        "g": 6,
-        "e": 0,
         "p": 6,
-        "pts": 24
+        "pts": 27
       },
       {
         "posicion": 12,
         "equipo": "LOS ALBOS",
-        "pj": 14,
-        "g": 4,
+        "pj": 15,
+        "g": 5,
         "e": 1,
         "p": 9,
-        "pts": 23
+        "pts": 26
       },
       {
         "posicion": 13,
         "equipo": "C. S. y D. PAMPERO",
-        "pj": 12,
-        "g": 3,
+        "pj": 15,
+        "g": 4,
         "e": 2,
-        "p": 7,
-        "pts": 20
+        "p": 9,
+        "pts": 25
       },
       {
         "posicion": 14,
         "equipo": "EST. PORTEÑO ROJO",
-        "pj": 12,
-        "g": 2,
+        "pj": 14,
+        "g": 4,
         "e": 2,
         "p": 8,
-        "pts": 18
+        "pts": 24
       },
       {
         "posicion": 15,
         "equipo": "VILLA HERMINIA",
-        "pj": 11,
+        "pj": 15,
         "g": 1,
         "e": 1,
-        "p": 9,
-        "pts": 14
+        "p": 13,
+        "pts": 18
       }
     ],
     "2016/17": [
       {
         "posicion": 1,
-        "equipo": "LOS CUERVOS",
-        "pj": 14,
-        "g": 13,
-        "e": 0,
-        "p": 1,
-        "pts": 40
-      },
-      {
-        "posicion": 2,
-        "equipo": "VILLA LURO NORTE",
-        "pj": 13,
-        "g": 12,
-        "e": 0,
-        "p": 1,
-        "pts": 37
-      },
-      {
-        "posicion": 2,
         "equipo": "PLATENSE BLANCO",
-        "pj": 13,
-        "g": 12,
+        "pj": 15,
+        "g": 14,
         "e": 0,
         "p": 1,
-        "pts": 37
+        "pts": 43
       },
       {
-        "posicion": 4,
-        "equipo": "C. A. VIRGEN DEL CARMEN",
-        "pj": 14,
-        "g": 10,
+        "posicion": 1,
+        "equipo": "LOS CUERVOS",
+        "pj": 15,
+        "g": 14,
         "e": 0,
-        "p": 4,
-        "pts": 34
+        "p": 1,
+        "pts": 43
+      },
+      {
+        "posicion": 3,
+        "equipo": "VILLA LURO NORTE",
+        "pj": 14,
+        "g": 12,
+        "e": 0,
+        "p": 2,
+        "pts": 38
+      },
+      {
+        "posicion": 3,
+        "equipo": "ESTRELLA DE BOEDO",
+        "pj": 15,
+        "g": 11,
+        "e": 1,
+        "p": 3,
+        "pts": 38
       },
       {
         "posicion": 5,
-        "equipo": "C. S. y D. PAMPERO",
-        "pj": 12,
-        "g": 9,
+        "equipo": "C. A. VIRGEN DEL CARMEN",
+        "pj": 15,
+        "g": 11,
         "e": 0,
-        "p": 3,
-        "pts": 30
+        "p": 4,
+        "pts": 37
       },
       {
         "posicion": 6,
-        "equipo": "ESTRELLA DE BOEDO",
-        "pj": 12,
+        "equipo": "C. S. y D. PAMPERO",
+        "pj": 15,
+        "g": 10,
+        "e": 0,
+        "p": 5,
+        "pts": 35
+      },
+      {
+        "posicion": 7,
+        "equipo": "A. A. A. J.",
+        "pj": 15,
         "g": 8,
         "e": 1,
-        "p": 3,
-        "pts": 29
+        "p": 6,
+        "pts": 32
       },
       {
-        "posicion": 6,
+        "posicion": 8,
         "equipo": "LOS ALBOS",
-        "pj": 14,
+        "pj": 15,
         "g": 7,
-        "e": 1,
+        "e": 2,
         "p": 6,
-        "pts": 29
-      },
-      {
-        "posicion": 6,
-        "equipo": "A. A. A. J.",
-        "pj": 14,
-        "g": 7,
-        "e": 1,
-        "p": 6,
-        "pts": 29
+        "pts": 31
       },
       {
         "posicion": 9,
         "equipo": "CLUB LA PATERNAL",
-        "pj": 14,
+        "pj": 15,
         "g": 6,
-        "e": 1,
+        "e": 2,
         "p": 7,
-        "pts": 27
+        "pts": 29
       },
       {
         "posicion": 10,
         "equipo": "NUEVA CHICAGO",
-        "pj": 13,
-        "g": 5,
+        "pj": 15,
+        "g": 6,
         "e": 1,
-        "p": 7,
-        "pts": 24
+        "p": 8,
+        "pts": 28
       },
       {
         "posicion": 11,
         "equipo": "CLUB AT. LUGANO",
-        "pj": 12,
+        "pj": 13,
         "g": 5,
         "e": 0,
-        "p": 7,
-        "pts": 22
+        "p": 8,
+        "pts": 23
       },
       {
         "posicion": 12,
-        "equipo": "FLORES CLUB",
+        "equipo": "EST. PORTEÑO ROJO",
         "pj": 14,
+        "g": 3,
+        "e": 1,
+        "p": 10,
+        "pts": 21
+      },
+      {
+        "posicion": 13,
+        "equipo": "FLORES CLUB",
+        "pj": 15,
         "g": 3,
         "e": 0,
         "p": 11,
         "pts": 20
       },
       {
-        "posicion": 13,
-        "equipo": "EST. PORTEÑO ROJO",
-        "pj": 12,
+        "posicion": 14,
+        "equipo": "VILLA HERMINIA",
+        "pj": 15,
         "g": 2,
-        "e": 1,
-        "p": 9,
-        "pts": 17
+        "e": 0,
+        "p": 13,
+        "pts": 19
       },
       {
         "posicion": 14,
         "equipo": "CLUB PACIFICO",
-        "pj": 14,
-        "g": 0,
+        "pj": 15,
+        "g": 1,
         "e": 2,
         "p": 12,
-        "pts": 16
-      },
-      {
-        "posicion": 15,
-        "equipo": "VILLA HERMINIA",
-        "pj": 11,
-        "g": 2,
-        "e": 0,
-        "p": 9,
-        "pts": 15
+        "pts": 19
       }
     ],
     "2018/19": [
       {
         "posicion": 1,
         "equipo": "VILLA LURO NORTE",
-        "pj": 13,
-        "g": 13,
+        "pj": 14,
+        "g": 14,
         "e": 0,
         "p": 0,
-        "pts": 39
+        "pts": 42
       },
       {
         "posicion": 2,
+        "equipo": "NUEVA CHICAGO",
+        "pj": 15,
+        "g": 13,
+        "e": 0,
+        "p": 2,
+        "pts": 41
+      },
+      {
+        "posicion": 2,
+        "equipo": "PLATENSE BLANCO",
+        "pj": 15,
+        "g": 13,
+        "e": 0,
+        "p": 2,
+        "pts": 41
+      },
+      {
+        "posicion": 4,
         "equipo": "A. A. A. J.",
-        "pj": 14,
-        "g": 11,
+        "pj": 15,
+        "g": 12,
         "e": 0,
         "p": 3,
-        "pts": 36
-      },
-      {
-        "posicion": 3,
-        "equipo": "NUEVA CHICAGO",
-        "pj": 13,
-        "g": 11,
-        "e": 0,
-        "p": 2,
-        "pts": 35
-      },
-      {
-        "posicion": 3,
-        "equipo": "PLATENSE BLANCO",
-        "pj": 13,
-        "g": 11,
-        "e": 0,
-        "p": 2,
-        "pts": 35
+        "pts": 39
       },
       {
         "posicion": 5,
         "equipo": "FLORES CLUB",
-        "pj": 14,
-        "g": 10,
+        "pj": 15,
+        "g": 11,
         "e": 0,
         "p": 4,
-        "pts": 34
+        "pts": 37
       },
       {
         "posicion": 6,
         "equipo": "LOS CUERVOS",
-        "pj": 14,
+        "pj": 15,
         "g": 9,
         "e": 0,
-        "p": 5,
-        "pts": 32
+        "p": 6,
+        "pts": 33
       },
       {
         "posicion": 7,
-        "equipo": "LOS ALBOS",
-        "pj": 14,
-        "g": 5,
-        "e": 1,
-        "p": 8,
-        "pts": 25
-      },
-      {
-        "posicion": 7,
-        "equipo": "C. A. VIRGEN DEL CARMEN",
-        "pj": 14,
-        "g": 5,
-        "e": 1,
-        "p": 8,
-        "pts": 25
-      },
-      {
-        "posicion": 9,
         "equipo": "ESTRELLA DE BOEDO",
-        "pj": 12,
-        "g": 5,
+        "pj": 15,
+        "g": 7,
         "e": 2,
-        "p": 5,
-        "pts": 24
+        "p": 6,
+        "pts": 31
       },
       {
-        "posicion": 10,
+        "posicion": 8,
         "equipo": "CLUB LA PATERNAL",
-        "pj": 14,
+        "pj": 15,
+        "g": 6,
+        "e": 0,
+        "p": 8,
+        "pts": 26
+      },
+      {
+        "posicion": 8,
+        "equipo": "LOS ALBOS",
+        "pj": 15,
+        "g": 5,
+        "e": 1,
+        "p": 9,
+        "pts": 26
+      },
+      {
+        "posicion": 8,
+        "equipo": "C. A. VIRGEN DEL CARMEN",
+        "pj": 15,
+        "g": 5,
+        "e": 1,
+        "p": 9,
+        "pts": 26
+      },
+      {
+        "posicion": 11,
+        "equipo": "C. S. y D. PAMPERO",
+        "pj": 15,
+        "g": 4,
+        "e": 2,
+        "p": 9,
+        "pts": 25
+      },
+      {
+        "posicion": 11,
+        "equipo": "CLUB PACIFICO",
+        "pj": 15,
+        "g": 4,
+        "e": 2,
+        "p": 9,
+        "pts": 25
+      },
+      {
+        "posicion": 13,
+        "equipo": "CLUB AT. LUGANO",
+        "pj": 13,
         "g": 5,
         "e": 0,
         "p": 8,
         "pts": 23
       },
       {
-        "posicion": 11,
-        "equipo": "CLUB AT. LUGANO",
-        "pj": 12,
-        "g": 5,
-        "e": 0,
-        "p": 7,
-        "pts": 22
-      },
-      {
-        "posicion": 11,
-        "equipo": "CLUB PACIFICO",
+        "posicion": 14,
+        "equipo": "EST. PORTEÑO ROJO",
         "pj": 14,
         "g": 3,
         "e": 2,
@@ -658,64 +676,73 @@
         "pts": 22
       },
       {
-        "posicion": 13,
-        "equipo": "C. S. y D. PAMPERO",
-        "pj": 12,
-        "g": 3,
-        "e": 2,
-        "p": 7,
-        "pts": 20
-      },
-      {
-        "posicion": 14,
-        "equipo": "EST. PORTEÑO ROJO",
-        "pj": 12,
-        "g": 2,
-        "e": 2,
-        "p": 8,
-        "pts": 18
-      },
-      {
         "posicion": 15,
         "equipo": "VILLA HERMINIA",
-        "pj": 11,
+        "pj": 15,
         "g": 2,
         "e": 0,
-        "p": 9,
-        "pts": 15
+        "p": 13,
+        "pts": 19
       }
     ],
     "2020/21/22": [
       {
         "posicion": 1,
         "equipo": "CLUB LA PATERNAL",
-        "pj": 14,
-        "g": 13,
+        "pj": 15,
+        "g": 14,
         "e": 1,
         "p": 0,
-        "pts": 41
+        "pts": 44
       },
       {
         "posicion": 2,
         "equipo": "A. A. A. J.",
-        "pj": 14,
-        "g": 13,
+        "pj": 15,
+        "g": 14,
         "e": 0,
         "p": 1,
-        "pts": 40
+        "pts": 43
       },
       {
         "posicion": 3,
         "equipo": "PLATENSE BLANCO",
-        "pj": 13,
-        "g": 11,
+        "pj": 15,
+        "g": 13,
         "e": 1,
         "p": 1,
-        "pts": 36
+        "pts": 42
       },
       {
         "posicion": 4,
+        "equipo": "ESTRELLA DE BOEDO",
+        "pj": 15,
+        "g": 11,
+        "e": 0,
+        "p": 4,
+        "pts": 37
+      },
+      {
+        "posicion": 5,
         "equipo": "LOS CUERVOS",
+        "pj": 15,
+        "g": 9,
+        "e": 0,
+        "p": 6,
+        "pts": 33
+      },
+      {
+        "posicion": 5,
+        "equipo": "NUEVA CHICAGO",
+        "pj": 15,
+        "g": 9,
+        "e": 0,
+        "p": 6,
+        "pts": 33
+      },
+      {
+        "posicion": 7,
+        "equipo": "VILLA LURO NORTE",
         "pj": 14,
         "g": 9,
         "e": 0,
@@ -723,103 +750,76 @@
         "pts": 32
       },
       {
-        "posicion": 5,
-        "equipo": "NUEVA CHICAGO",
-        "pj": 13,
-        "g": 9,
-        "e": 0,
-        "p": 4,
-        "pts": 31
-      },
-      {
-        "posicion": 6,
-        "equipo": "LOS ALBOS",
-        "pj": 14,
-        "g": 8,
-        "e": 0,
-        "p": 6,
-        "pts": 30
-      },
-      {
-        "posicion": 7,
-        "equipo": "VILLA LURO NORTE",
-        "pj": 13,
-        "g": 8,
-        "e": 0,
-        "p": 5,
-        "pts": 29
-      },
-      {
         "posicion": 8,
-        "equipo": "ESTRELLA DE BOEDO",
-        "pj": 12,
+        "equipo": "LOS ALBOS",
+        "pj": 15,
         "g": 8,
         "e": 0,
-        "p": 4,
-        "pts": 28
+        "p": 7,
+        "pts": 31
       },
       {
         "posicion": 9,
         "equipo": "CLUB AT. LUGANO",
-        "pj": 12,
-        "g": 6,
+        "pj": 13,
+        "g": 7,
         "e": 1,
         "p": 4,
-        "pts": 24
+        "pts": 27
       },
       {
         "posicion": 10,
         "equipo": "C. A. VIRGEN DEL CARMEN",
-        "pj": 14,
-        "g": 4,
+        "pj": 15,
+        "g": 5,
         "e": 1,
         "p": 9,
-        "pts": 23
+        "pts": 26
       },
       {
         "posicion": 11,
         "equipo": "C. S. y D. PAMPERO",
-        "pj": 12,
-        "g": 4,
+        "pj": 15,
+        "g": 5,
         "e": 0,
-        "p": 8,
-        "pts": 20
+        "p": 10,
+        "pts": 25
       },
       {
         "posicion": 12,
         "equipo": "EST. PORTEÑO ROJO",
-        "pj": 12,
+        "pj": 14,
+        "g": 4,
+        "e": 0,
+        "p": 10,
+        "pts": 22
+      },
+      {
+        "posicion": 13,
+        "equipo": "CLUB PACIFICO",
+        "pj": 15,
         "g": 3,
         "e": 0,
-        "p": 9,
-        "pts": 18
+        "p": 12,
+        "pts": 21
       },
       {
-        "posicion": 12,
-        "equipo": "CLUB PACIFICO",
-        "pj": 14,
-        "g": 2,
+        "posicion": 13,
+        "equipo": "VILLA HERMINIA",
+        "pj": 15,
+        "g": 3,
         "e": 0,
         "p": 12,
-        "pts": 18
-      },
-      {
-        "posicion": 12,
-        "equipo": "FLORES CLUB",
-        "pj": 14,
-        "g": 2,
-        "e": 0,
-        "p": 12,
-        "pts": 18
+        "pts": 21
       },
       {
         "posicion": 15,
-        "equipo": "VILLA HERMINIA",
-        "pj": 11,
-        "g": 3,
+        "equipo": "FLORES CLUB",
+        "pj": 15,
+        "g": 2,
         "e": 0,
-        "p": 8,
-        "pts": 17
+        "p": 12,
+        "pts": 18
       }
     ]
   },

@@ -2,138 +2,138 @@
   "general": [
     {
       "posicion": 1,
-      "equipo": "JUVENTUD DE LINIERS",
-      "pj": 98,
-      "g": 53,
-      "e": 15,
-      "p": 30,
-      "pts": 219
+      "equipo": "MIRIÑAQUE",
+      "pj": 105,
+      "g": 61,
+      "e": 16,
+      "p": 28,
+      "pts": 243
     },
     {
       "posicion": 2,
-      "equipo": "MIRIÑAQUE",
-      "pj": 91,
-      "g": 53,
-      "e": 14,
-      "p": 24,
-      "pts": 211
+      "equipo": "JUVENTUD DE LINIERS",
+      "pj": 105,
+      "g": 57,
+      "e": 17,
+      "p": 31,
+      "pts": 236
     },
     {
       "posicion": 3,
-      "equipo": "RACING CLUB 2",
-      "pj": 95,
-      "g": 48,
-      "e": 16,
-      "p": 31,
-      "pts": 207
+      "equipo": "ESTRADA 1",
+      "pj": 105,
+      "g": 58,
+      "e": 14,
+      "p": 32,
+      "pts": 234
     },
     {
       "posicion": 4,
-      "equipo": "AGRONOMIA CENTRAL",
-      "pj": 98,
-      "g": 49,
-      "e": 10,
-      "p": 39,
-      "pts": 206
+      "equipo": "RACING CLUB 2",
+      "pj": 104,
+      "g": 52,
+      "e": 18,
+      "p": 34,
+      "pts": 226
     },
     {
       "posicion": 5,
       "equipo": "CLUB LOMAS DEL MIRADOR",
-      "pj": 97,
-      "g": 43,
+      "pj": 104,
+      "g": 50,
       "e": 21,
       "p": 33,
-      "pts": 204
+      "pts": 225
     },
     {
       "posicion": 6,
-      "equipo": "ESTRADA 1",
-      "pj": 91,
+      "equipo": "RIO DE LA PLATA ''1''",
+      "pj": 105,
       "g": 52,
-      "e": 8,
-      "p": 30,
-      "pts": 202
+      "e": 14,
+      "p": 39,
+      "pts": 223
     },
     {
       "posicion": 7,
-      "equipo": "COMU",
-      "pj": 98,
-      "g": 45,
-      "e": 10,
+      "equipo": "AGRONOMIA CENTRAL",
+      "pj": 105,
+      "g": 51,
+      "e": 12,
       "p": 42,
-      "pts": 197
+      "pts": 219
     },
     {
-      "posicion": 8,
-      "equipo": "RIO DE LA PLATA ''1''",
-      "pj": 91,
-      "g": 47,
-      "e": 11,
-      "p": 33,
-      "pts": 196
+      "posicion": 7,
+      "equipo": "DEPORTIVO RIESTRA",
+      "pj": 105,
+      "g": 48,
+      "e": 18,
+      "p": 39,
+      "pts": 219
     },
     {
       "posicion": 9,
-      "equipo": "CLUB ATLETICO SAN TELMO",
-      "pj": 98,
-      "g": 45,
-      "e": 7,
-      "p": 46,
-      "pts": 195
+      "equipo": "COMU",
+      "pj": 105,
+      "g": 47,
+      "e": 12,
+      "p": 45,
+      "pts": 210
     },
     {
       "posicion": 10,
-      "equipo": "DEPORTIVO RIESTRA",
-      "pj": 91,
-      "g": 44,
-      "e": 15,
-      "p": 32,
-      "pts": 194
+      "equipo": "CLUB ATLETICO SAN TELMO",
+      "pj": 105,
+      "g": 47,
+      "e": 9,
+      "p": 49,
+      "pts": 208
     },
     {
       "posicion": 11,
       "equipo": "CIENCIA Y LABOR",
-      "pj": 98,
-      "g": 48,
-      "e": 5,
-      "p": 33,
-      "pts": 187
+      "pj": 105,
+      "g": 52,
+      "e": 6,
+      "p": 34,
+      "pts": 202
     },
     {
-      "posicion": 12,
+      "posicion": 11,
       "equipo": "C. S. y D. MORAN",
-      "pj": 91,
-      "g": 39,
+      "pj": 105,
+      "g": 44,
       "e": 10,
-      "p": 41,
-      "pts": 178
+      "p": 50,
+      "pts": 202
     },
     {
       "posicion": 13,
       "equipo": "ALL BOYS \"A\"",
-      "pj": 96,
-      "g": 36,
-      "e": 10,
-      "p": 49,
-      "pts": 177
+      "pj": 105,
+      "g": 38,
+      "e": 12,
+      "p": 54,
+      "pts": 192
     },
     {
       "posicion": 14,
       "equipo": "SOCIAL LYNCH",
-      "pj": 84,
-      "g": 38,
-      "e": 5,
-      "p": 35,
-      "pts": 159
+      "pj": 98,
+      "g": 45,
+      "e": 7,
+      "p": 40,
+      "pts": 189
     },
     {
-      "posicion": 14,
+      "posicion": 15,
       "equipo": "ESTRELLA DEL OESTE",
-      "pj": 91,
-      "g": 28,
-      "e": 13,
-      "p": 49,
-      "pts": 159
+      "pj": 98,
+      "g": 30,
+      "e": 14,
+      "p": 53,
+      "pts": 171
     }
   ],
   "categorias": {
@@ -141,269 +141,132 @@
       {
         "posicion": 1,
         "equipo": "CIENCIA Y LABOR",
-        "pj": 14,
-        "g": 12,
+        "pj": 15,
+        "g": 13,
         "e": 1,
         "p": 1,
-        "pts": 39
+        "pts": 42
       },
       {
-        "posicion": 2,
+        "posicion": 1,
         "equipo": "DEPORTIVO RIESTRA",
-        "pj": 13,
-        "g": 11,
+        "pj": 15,
+        "g": 13,
         "e": 1,
         "p": 1,
-        "pts": 36
+        "pts": 42
       },
       {
         "posicion": 3,
-        "equipo": "JUVENTUD DE LINIERS",
+        "equipo": "SOCIAL LYNCH",
         "pj": 14,
-        "g": 9,
-        "e": 2,
-        "p": 3,
-        "pts": 34
+        "g": 12,
+        "e": 0,
+        "p": 2,
+        "pts": 38
       },
       {
         "posicion": 4,
-        "equipo": "SOCIAL LYNCH",
-        "pj": 12,
-        "g": 10,
-        "e": 0,
-        "p": 2,
-        "pts": 32
+        "equipo": "JUVENTUD DE LINIERS",
+        "pj": 15,
+        "g": 9,
+        "e": 3,
+        "p": 3,
+        "pts": 36
       },
       {
         "posicion": 5,
         "equipo": "CLUB LOMAS DEL MIRADOR",
-        "pj": 14,
-        "g": 8,
-        "e": 1,
-        "p": 5,
-        "pts": 31
-      },
-      {
-        "posicion": 5,
-        "equipo": "AGRONOMIA CENTRAL",
-        "pj": 14,
-        "g": 7,
-        "e": 3,
-        "p": 4,
-        "pts": 31
-      },
-      {
-        "posicion": 7,
-        "equipo": "CLUB ATLETICO SAN TELMO",
-        "pj": 14,
-        "g": 7,
-        "e": 2,
-        "p": 5,
-        "pts": 30
-      },
-      {
-        "posicion": 7,
-        "equipo": "MIRIÑAQUE",
-        "pj": 13,
-        "g": 7,
-        "e": 3,
-        "p": 3,
-        "pts": 30
-      },
-      {
-        "posicion": 9,
-        "equipo": "COMU",
-        "pj": 14,
-        "g": 5,
-        "e": 1,
-        "p": 8,
-        "pts": 25
-      },
-      {
-        "posicion": 10,
-        "equipo": "ESTRADA 1",
-        "pj": 13,
-        "g": 5,
-        "e": 1,
-        "p": 7,
-        "pts": 24
-      },
-      {
-        "posicion": 10,
-        "equipo": "C. S. y D. MORAN",
-        "pj": 13,
-        "g": 5,
-        "e": 1,
-        "p": 7,
-        "pts": 24
-      },
-      {
-        "posicion": 10,
-        "equipo": "RIO DE LA PLATA ''1''",
-        "pj": 13,
-        "g": 5,
-        "e": 1,
-        "p": 7,
-        "pts": 24
-      },
-      {
-        "posicion": 13,
-        "equipo": "RACING CLUB 2",
-        "pj": 14,
-        "g": 3,
-        "e": 2,
-        "p": 9,
-        "pts": 22
-      },
-      {
-        "posicion": 14,
-        "equipo": "ALL BOYS \"A\"",
-        "pj": 14,
-        "g": 3,
-        "e": 1,
-        "p": 10,
-        "pts": 21
-      },
-      {
-        "posicion": 15,
-        "equipo": "ESTRELLA DEL OESTE",
-        "pj": 13,
-        "g": 1,
-        "e": 0,
-        "p": 12,
-        "pts": 15
-      }
-    ],
-    "2013": [
-      {
-        "posicion": 1,
-        "equipo": "ESTRADA 1",
-        "pj": 13,
-        "g": 12,
-        "e": 0,
-        "p": 1,
-        "pts": 37
-      },
-      {
-        "posicion": 2,
-        "equipo": "AGRONOMIA CENTRAL",
-        "pj": 14,
-        "g": 10,
-        "e": 1,
-        "p": 3,
-        "pts": 35
-      },
-      {
-        "posicion": 3,
-        "equipo": "RIO DE LA PLATA ''1''",
-        "pj": 13,
-        "g": 10,
-        "e": 1,
-        "p": 2,
-        "pts": 34
-      },
-      {
-        "posicion": 3,
-        "equipo": "CLUB ATLETICO SAN TELMO",
-        "pj": 14,
-        "g": 10,
-        "e": 0,
-        "p": 4,
-        "pts": 34
-      },
-      {
-        "posicion": 3,
-        "equipo": "MIRIÑAQUE",
-        "pj": 13,
+        "pj": 15,
         "g": 9,
-        "e": 3,
-        "p": 1,
+        "e": 1,
+        "p": 5,
         "pts": 34
       },
       {
         "posicion": 6,
-        "equipo": "SOCIAL LYNCH",
-        "pj": 12,
-        "g": 10,
-        "e": 0,
-        "p": 2,
+        "equipo": "MIRIÑAQUE",
+        "pj": 15,
+        "g": 7,
+        "e": 4,
+        "p": 4,
+        "pts": 33
+      },
+      {
+        "posicion": 7,
+        "equipo": "AGRONOMIA CENTRAL",
+        "pj": 15,
+        "g": 7,
+        "e": 3,
+        "p": 5,
         "pts": 32
       },
       {
         "posicion": 7,
-        "equipo": "RACING CLUB 2",
-        "pj": 14,
-        "g": 5,
-        "e": 4,
+        "equipo": "CLUB ATLETICO SAN TELMO",
+        "pj": 15,
+        "g": 7,
+        "e": 3,
         "p": 5,
+        "pts": 32
+      },
+      {
+        "posicion": 9,
+        "equipo": "ESTRADA 1",
+        "pj": 15,
+        "g": 6,
+        "e": 1,
+        "p": 8,
         "pts": 28
       },
       {
-        "posicion": 8,
-        "equipo": "ALL BOYS \"A\"",
-        "pj": 14,
-        "g": 6,
-        "e": 1,
-        "p": 7,
-        "pts": 27
-      },
-      {
-        "posicion": 8,
-        "equipo": "JUVENTUD DE LINIERS",
-        "pj": 14,
-        "g": 6,
-        "e": 1,
-        "p": 7,
-        "pts": 27
-      },
-      {
-        "posicion": 10,
+        "posicion": 9,
         "equipo": "C. S. y D. MORAN",
-        "pj": 13,
+        "pj": 15,
         "g": 6,
         "e": 1,
-        "p": 6,
-        "pts": 26
+        "p": 8,
+        "pts": 28
       },
       {
-        "posicion": 10,
-        "equipo": "DEPORTIVO RIESTRA",
-        "pj": 13,
-        "g": 6,
-        "e": 1,
-        "p": 6,
-        "pts": 26
-      },
-      {
-        "posicion": 12,
+        "posicion": 11,
         "equipo": "COMU",
-        "pj": 14,
+        "pj": 15,
         "g": 5,
         "e": 1,
-        "p": 7,
-        "pts": 24
+        "p": 9,
+        "pts": 26
+      },
+      {
+        "posicion": 11,
+        "equipo": "RIO DE LA PLATA ''1''",
+        "pj": 15,
+        "g": 5,
+        "e": 1,
+        "p": 9,
+        "pts": 26
       },
       {
         "posicion": 13,
-        "equipo": "CLUB LOMAS DEL MIRADOR",
-        "pj": 14,
-        "g": 1,
-        "e": 3,
-        "p": 10,
-        "pts": 19
+        "equipo": "RACING CLUB 2",
+        "pj": 15,
+        "g": 4,
+        "e": 2,
+        "p": 9,
+        "pts": 25
       },
       {
         "posicion": 14,
-        "equipo": "ESTRELLA DEL OESTE",
-        "pj": 13,
-        "g": 2,
-        "e": 1,
+        "equipo": "ALL BOYS \"A\"",
+        "pj": 15,
+        "g": 3,
+        "e": 2,
         "p": 10,
-        "pts": 18
+        "pts": 23
       },
       {
         "posicion": 15,
-        "equipo": "CIENCIA Y LABOR",
+        "equipo": "ESTRELLA DEL OESTE",
         "pj": 14,
         "g": 1,
         "e": 0,
@@ -411,109 +274,264 @@
         "pts": 16
       }
     ],
-    "2018": [
+    "2013": [
       {
         "posicion": 1,
-        "equipo": "DEPORTIVO RIESTRA",
-        "pj": 13,
-        "g": 10,
-        "e": 2,
-        "p": 1,
-        "pts": 35
-      },
-      {
-        "posicion": 1,
-        "equipo": "MIRIÑAQUE",
-        "pj": 13,
-        "g": 10,
-        "e": 2,
-        "p": 1,
-        "pts": 35
-      },
-      {
-        "posicion": 3,
-        "equipo": "JUVENTUD DE LINIERS",
-        "pj": 14,
-        "g": 9,
-        "e": 2,
-        "p": 3,
-        "pts": 34
-      },
-      {
-        "posicion": 4,
         "equipo": "ESTRADA 1",
-        "pj": 13,
-        "g": 9,
-        "e": 2,
+        "pj": 15,
+        "g": 13,
+        "e": 1,
+        "p": 1,
+        "pts": 42
+      },
+      {
+        "posicion": 2,
+        "equipo": "SOCIAL LYNCH",
+        "pj": 14,
+        "g": 12,
+        "e": 0,
         "p": 2,
-        "pts": 33
+        "pts": 38
+      },
+      {
+        "posicion": 2,
+        "equipo": "RIO DE LA PLATA ''1''",
+        "pj": 15,
+        "g": 11,
+        "e": 1,
+        "p": 3,
+        "pts": 38
+      },
+      {
+        "posicion": 2,
+        "equipo": "MIRIÑAQUE",
+        "pj": 15,
+        "g": 10,
+        "e": 3,
+        "p": 2,
+        "pts": 38
       },
       {
         "posicion": 5,
-        "equipo": "CLUB ATLETICO SAN TELMO",
-        "pj": 14,
-        "g": 8,
-        "e": 2,
+        "equipo": "AGRONOMIA CENTRAL",
+        "pj": 15,
+        "g": 10,
+        "e": 1,
         "p": 4,
-        "pts": 32
+        "pts": 36
       },
       {
         "posicion": 6,
-        "equipo": "RIO DE LA PLATA ''1''",
-        "pj": 13,
-        "g": 8,
+        "equipo": "CLUB ATLETICO SAN TELMO",
+        "pj": 15,
+        "g": 10,
+        "e": 0,
+        "p": 5,
+        "pts": 35
+      },
+      {
+        "posicion": 7,
+        "equipo": "DEPORTIVO RIESTRA",
+        "pj": 15,
+        "g": 7,
         "e": 2,
-        "p": 3,
+        "p": 6,
         "pts": 31
       },
       {
         "posicion": 7,
         "equipo": "RACING CLUB 2",
-        "pj": 14,
-        "g": 7,
-        "e": 2,
+        "pj": 15,
+        "g": 6,
+        "e": 4,
         "p": 5,
-        "pts": 30
+        "pts": 31
       },
       {
-        "posicion": 8,
-        "equipo": "C. S. y D. MORAN",
-        "pj": 13,
-        "g": 8,
-        "e": 0,
-        "p": 5,
-        "pts": 29
-      },
-      {
-        "posicion": 8,
-        "equipo": "AGRONOMIA CENTRAL",
-        "pj": 14,
-        "g": 7,
-        "e": 1,
-        "p": 6,
-        "pts": 29
-      },
-      {
-        "posicion": 10,
+        "posicion": 9,
         "equipo": "ALL BOYS \"A\"",
-        "pj": 14,
+        "pj": 15,
         "g": 6,
         "e": 2,
-        "p": 6,
-        "pts": 28
+        "p": 7,
+        "pts": 29
+      },
+      {
+        "posicion": 9,
+        "equipo": "JUVENTUD DE LINIERS",
+        "pj": 15,
+        "g": 6,
+        "e": 2,
+        "p": 7,
+        "pts": 29
       },
       {
         "posicion": 11,
-        "equipo": "CLUB LOMAS DEL MIRADOR",
-        "pj": 14,
-        "g": 3,
-        "e": 5,
-        "p": 6,
-        "pts": 25
+        "equipo": "C. S. y D. MORAN",
+        "pj": 15,
+        "g": 6,
+        "e": 1,
+        "p": 8,
+        "pts": 28
       },
       {
         "posicion": 12,
         "equipo": "COMU",
+        "pj": 15,
+        "g": 5,
+        "e": 1,
+        "p": 8,
+        "pts": 25
+      },
+      {
+        "posicion": 13,
+        "equipo": "CLUB LOMAS DEL MIRADOR",
+        "pj": 15,
+        "g": 2,
+        "e": 3,
+        "p": 10,
+        "pts": 22
+      },
+      {
+        "posicion": 14,
+        "equipo": "ESTRELLA DEL OESTE",
+        "pj": 14,
+        "g": 2,
+        "e": 2,
+        "p": 10,
+        "pts": 20
+      },
+      {
+        "posicion": 15,
+        "equipo": "CIENCIA Y LABOR",
+        "pj": 15,
+        "g": 1,
+        "e": 1,
+        "p": 13,
+        "pts": 18
+      }
+    ],
+    "2018": [
+      {
+        "posicion": 1,
+        "equipo": "MIRIÑAQUE",
+        "pj": 15,
+        "g": 11,
+        "e": 2,
+        "p": 2,
+        "pts": 39
+      },
+      {
+        "posicion": 2,
+        "equipo": "DEPORTIVO RIESTRA",
+        "pj": 15,
+        "g": 10,
+        "e": 3,
+        "p": 2,
+        "pts": 38
+      },
+      {
+        "posicion": 2,
+        "equipo": "ESTRADA 1",
+        "pj": 15,
+        "g": 10,
+        "e": 3,
+        "p": 2,
+        "pts": 38
+      },
+      {
+        "posicion": 4,
+        "equipo": "JUVENTUD DE LINIERS",
+        "pj": 15,
+        "g": 10,
+        "e": 2,
+        "p": 3,
+        "pts": 37
+      },
+      {
+        "posicion": 5,
+        "equipo": "RIO DE LA PLATA ''1''",
+        "pj": 15,
+        "g": 9,
+        "e": 2,
+        "p": 4,
+        "pts": 35
+      },
+      {
+        "posicion": 5,
+        "equipo": "CLUB ATLETICO SAN TELMO",
+        "pj": 15,
+        "g": 9,
+        "e": 2,
+        "p": 4,
+        "pts": 35
+      },
+      {
+        "posicion": 7,
+        "equipo": "C. S. y D. MORAN",
+        "pj": 15,
+        "g": 9,
+        "e": 0,
+        "p": 6,
+        "pts": 33
+      },
+      {
+        "posicion": 8,
+        "equipo": "RACING CLUB 2",
+        "pj": 15,
+        "g": 7,
+        "e": 3,
+        "p": 5,
+        "pts": 32
+      },
+      {
+        "posicion": 9,
+        "equipo": "AGRONOMIA CENTRAL",
+        "pj": 15,
+        "g": 7,
+        "e": 2,
+        "p": 6,
+        "pts": 31
+      },
+      {
+        "posicion": 10,
+        "equipo": "ALL BOYS \"A\"",
+        "pj": 15,
+        "g": 6,
+        "e": 2,
+        "p": 7,
+        "pts": 29
+      },
+      {
+        "posicion": 11,
+        "equipo": "CLUB LOMAS DEL MIRADOR",
+        "pj": 15,
+        "g": 4,
+        "e": 5,
+        "p": 6,
+        "pts": 28
+      },
+      {
+        "posicion": 12,
+        "equipo": "SOCIAL LYNCH",
+        "pj": 14,
+        "g": 4,
+        "e": 1,
+        "p": 9,
+        "pts": 23
+      },
+      {
+        "posicion": 12,
+        "equipo": "COMU",
+        "pj": 15,
+        "g": 3,
+        "e": 2,
+        "p": 10,
+        "pts": 23
+      },
+      {
+        "posicion": 14,
+        "equipo": "ESTRELLA DEL OESTE",
         "pj": 14,
         "g": 3,
         "e": 1,
@@ -521,301 +539,283 @@
         "pts": 21
       },
       {
-        "posicion": 13,
-        "equipo": "SOCIAL LYNCH",
-        "pj": 12,
-        "g": 4,
-        "e": 0,
-        "p": 8,
-        "pts": 20
-      },
-      {
-        "posicion": 14,
+        "posicion": 15,
         "equipo": "CIENCIA Y LABOR",
-        "pj": 14,
+        "pj": 15,
         "g": 2,
         "e": 0,
-        "p": 12,
-        "pts": 18
-      },
-      {
-        "posicion": 14,
-        "equipo": "ESTRELLA DEL OESTE",
-        "pj": 13,
-        "g": 2,
-        "e": 1,
-        "p": 10,
-        "pts": 18
+        "p": 13,
+        "pts": 19
       }
     ],
     "2014": [
       {
         "posicion": 1,
         "equipo": "AGRONOMIA CENTRAL",
-        "pj": 14,
-        "g": 12,
+        "pj": 15,
+        "g": 13,
         "e": 1,
         "p": 1,
-        "pts": 39
+        "pts": 42
       },
       {
         "posicion": 2,
         "equipo": "CLUB LOMAS DEL MIRADOR",
-        "pj": 14,
-        "g": 9,
+        "pj": 15,
+        "g": 10,
         "e": 3,
         "p": 2,
-        "pts": 35
+        "pts": 38
       },
       {
         "posicion": 2,
         "equipo": "JUVENTUD DE LINIERS",
-        "pj": 14,
-        "g": 9,
+        "pj": 15,
+        "g": 10,
         "e": 3,
         "p": 2,
-        "pts": 35
+        "pts": 38
       },
       {
         "posicion": 4,
         "equipo": "COMU",
-        "pj": 14,
-        "g": 10,
+        "pj": 15,
+        "g": 11,
         "e": 0,
         "p": 4,
-        "pts": 34
+        "pts": 37
       },
       {
         "posicion": 5,
         "equipo": "C. S. y D. MORAN",
-        "pj": 13,
-        "g": 7,
+        "pj": 15,
+        "g": 8,
         "e": 5,
-        "p": 1,
-        "pts": 32
+        "p": 2,
+        "pts": 36
       },
       {
         "posicion": 6,
-        "equipo": "ESTRELLA DEL OESTE",
-        "pj": 13,
-        "g": 6,
-        "e": 4,
-        "p": 3,
-        "pts": 29
-      },
-      {
-        "posicion": 7,
         "equipo": "CIENCIA Y LABOR",
-        "pj": 14,
-        "g": 6,
+        "pj": 15,
+        "g": 7,
         "e": 2,
         "p": 6,
-        "pts": 28
+        "pts": 31
+      },
+      {
+        "posicion": 6,
+        "equipo": "ESTRADA 1",
+        "pj": 15,
+        "g": 7,
+        "e": 2,
+        "p": 6,
+        "pts": 31
       },
       {
         "posicion": 8,
-        "equipo": "ESTRADA 1",
-        "pj": 13,
+        "equipo": "ESTRELLA DEL OESTE",
+        "pj": 14,
         "g": 6,
-        "e": 1,
-        "p": 6,
-        "pts": 26
+        "e": 4,
+        "p": 4,
+        "pts": 30
       },
       {
         "posicion": 9,
-        "equipo": "SOCIAL LYNCH",
-        "pj": 12,
-        "g": 6,
-        "e": 1,
-        "p": 5,
-        "pts": 25
-      },
-      {
-        "posicion": 9,
-        "equipo": "RACING CLUB 2",
-        "pj": 13,
-        "g": 5,
-        "e": 2,
-        "p": 6,
-        "pts": 25
-      },
-      {
-        "posicion": 11,
         "equipo": "MIRIÑAQUE",
-        "pj": 13,
-        "g": 5,
+        "pj": 15,
+        "g": 6,
         "e": 1,
-        "p": 7,
-        "pts": 24
+        "p": 8,
+        "pts": 28
       },
       {
-        "posicion": 12,
-        "equipo": "DEPORTIVO RIESTRA",
-        "pj": 13,
-        "g": 4,
-        "e": 2,
+        "posicion": 10,
+        "equipo": "SOCIAL LYNCH",
+        "pj": 14,
+        "g": 6,
+        "e": 1,
         "p": 7,
-        "pts": 23
+        "pts": 27
+      },
+      {
+        "posicion": 10,
+        "equipo": "RACING CLUB 2",
+        "pj": 15,
+        "g": 5,
+        "e": 2,
+        "p": 8,
+        "pts": 27
+      },
+      {
+        "posicion": 10,
+        "equipo": "RIO DE LA PLATA ''1''",
+        "pj": 15,
+        "g": 5,
+        "e": 2,
+        "p": 8,
+        "pts": 27
       },
       {
         "posicion": 13,
-        "equipo": "RIO DE LA PLATA ''1''",
-        "pj": 13,
+        "equipo": "DEPORTIVO RIESTRA",
+        "pj": 15,
         "g": 4,
-        "e": 1,
-        "p": 8,
-        "pts": 22
+        "e": 2,
+        "p": 9,
+        "pts": 25
       },
       {
         "posicion": 14,
         "equipo": "ALL BOYS \"A\"",
-        "pj": 13,
-        "g": 3,
+        "pj": 15,
+        "g": 4,
         "e": 0,
-        "p": 9,
-        "pts": 18
+        "p": 10,
+        "pts": 22
       },
       {
-        "posicion": 14,
+        "posicion": 15,
         "equipo": "CLUB ATLETICO SAN TELMO",
-        "pj": 14,
-        "g": 2,
+        "pj": 15,
+        "g": 3,
         "e": 0,
         "p": 12,
-        "pts": 18
+        "pts": 21
       }
     ],
     "2017": [
       {
         "posicion": 1,
         "equipo": "RACING CLUB 2",
-        "pj": 14,
-        "g": 14,
+        "pj": 15,
+        "g": 15,
         "e": 0,
         "p": 0,
-        "pts": 42
+        "pts": 45
       },
       {
         "posicion": 2,
         "equipo": "MIRIÑAQUE",
-        "pj": 13,
-        "g": 10,
+        "pj": 15,
+        "g": 12,
         "e": 2,
         "p": 1,
-        "pts": 35
+        "pts": 41
       },
       {
         "posicion": 3,
         "equipo": "CLUB ATLETICO SAN TELMO",
-        "pj": 14,
+        "pj": 15,
         "g": 9,
         "e": 1,
+        "p": 5,
+        "pts": 34
+      },
+      {
+        "posicion": 3,
+        "equipo": "RIO DE LA PLATA ''1''",
+        "pj": 15,
+        "g": 8,
+        "e": 3,
         "p": 4,
+        "pts": 34
+      },
+      {
+        "posicion": 5,
+        "equipo": "C. S. y D. MORAN",
+        "pj": 15,
+        "g": 9,
+        "e": 0,
+        "p": 6,
         "pts": 33
       },
       {
-        "posicion": 4,
-        "equipo": "RIO DE LA PLATA ''1''",
-        "pj": 13,
-        "g": 8,
-        "e": 2,
+        "posicion": 5,
+        "equipo": "ESTRADA 1",
+        "pj": 15,
+        "g": 6,
+        "e": 6,
         "p": 3,
-        "pts": 31
+        "pts": 33
       },
       {
-        "posicion": 4,
+        "posicion": 7,
         "equipo": "ALL BOYS \"A\"",
-        "pj": 14,
+        "pj": 15,
         "g": 8,
-        "e": 1,
-        "p": 5,
-        "pts": 31
-      },
-      {
-        "posicion": 6,
-        "equipo": "AGRONOMIA CENTRAL",
-        "pj": 14,
-        "g": 7,
         "e": 1,
         "p": 6,
-        "pts": 29
+        "pts": 32
       },
       {
-        "posicion": 6,
-        "equipo": "ESTRADA 1",
-        "pj": 13,
-        "g": 6,
-        "e": 4,
-        "p": 3,
-        "pts": 29
-      },
-      {
-        "posicion": 6,
+        "posicion": 7,
         "equipo": "JUVENTUD DE LINIERS",
-        "pj": 14,
-        "g": 6,
+        "pj": 15,
+        "g": 7,
         "e": 3,
         "p": 5,
-        "pts": 29
+        "pts": 32
       },
       {
-        "posicion": 6,
+        "posicion": 7,
         "equipo": "CLUB LOMAS DEL MIRADOR",
-        "pj": 14,
-        "g": 5,
+        "pj": 15,
+        "g": 6,
         "e": 5,
         "p": 4,
-        "pts": 29
+        "pts": 32
       },
       {
         "posicion": 10,
-        "equipo": "COMU",
-        "pj": 14,
-        "g": 5,
-        "e": 4,
-        "p": 5,
-        "pts": 28
+        "equipo": "AGRONOMIA CENTRAL",
+        "pj": 15,
+        "g": 7,
+        "e": 2,
+        "p": 6,
+        "pts": 31
       },
       {
         "posicion": 11,
-        "equipo": "C. S. y D. MORAN",
-        "pj": 13,
-        "g": 7,
-        "e": 0,
+        "equipo": "COMU",
+        "pj": 15,
+        "g": 5,
+        "e": 4,
         "p": 6,
-        "pts": 27
+        "pts": 29
       },
       {
         "posicion": 12,
         "equipo": "DEPORTIVO RIESTRA",
-        "pj": 13,
+        "pj": 15,
         "g": 4,
-        "e": 3,
-        "p": 6,
-        "pts": 24
+        "e": 4,
+        "p": 7,
+        "pts": 27
       },
       {
         "posicion": 13,
         "equipo": "ESTRELLA DEL OESTE",
-        "pj": 13,
-        "g": 2,
+        "pj": 14,
+        "g": 3,
         "e": 2,
         "p": 9,
-        "pts": 19
+        "pts": 22
       },
       {
         "posicion": 14,
         "equipo": "SOCIAL LYNCH",
-        "pj": 12,
+        "pj": 14,
         "g": 1,
-        "e": 0,
-        "p": 5,
-        "pts": 8
+        "e": 1,
+        "p": 6,
+        "pts": 11
       },
       {
         "posicion": 15,
         "equipo": "CIENCIA Y LABOR",
-        "pj": 14,
+        "pj": 15,
         "g": 2,
         "e": 0,
         "p": 0,
@@ -826,242 +826,251 @@
       {
         "posicion": 1,
         "equipo": "CIENCIA Y LABOR",
-        "pj": 14,
-        "g": 14,
+        "pj": 15,
+        "g": 15,
         "e": 0,
         "p": 0,
-        "pts": 42
+        "pts": 45
       },
       {
         "posicion": 2,
         "equipo": "ESTRELLA DEL OESTE",
-        "pj": 13,
+        "pj": 14,
         "g": 10,
         "e": 3,
-        "p": 0,
-        "pts": 36
+        "p": 1,
+        "pts": 37
       },
       {
         "posicion": 3,
         "equipo": "COMU",
-        "pj": 14,
+        "pj": 15,
         "g": 9,
-        "e": 2,
+        "e": 3,
         "p": 3,
-        "pts": 34
+        "pts": 36
       },
       {
         "posicion": 3,
         "equipo": "RACING CLUB 2",
-        "pj": 14,
+        "pj": 15,
         "g": 7,
-        "e": 6,
+        "e": 7,
         "p": 1,
+        "pts": 36
+      },
+      {
+        "posicion": 5,
+        "equipo": "MIRIÑAQUE",
+        "pj": 15,
+        "g": 9,
+        "e": 1,
+        "p": 5,
         "pts": 34
       },
       {
         "posicion": 5,
         "equipo": "ALL BOYS \"A\"",
-        "pj": 14,
-        "g": 7,
+        "pj": 15,
+        "g": 8,
         "e": 3,
         "p": 4,
-        "pts": 31
-      },
-      {
-        "posicion": 6,
-        "equipo": "CLUB LOMAS DEL MIRADOR",
-        "pj": 14,
-        "g": 6,
-        "e": 4,
-        "p": 4,
-        "pts": 30
+        "pts": 34
       },
       {
         "posicion": 7,
-        "equipo": "MIRIÑAQUE",
-        "pj": 13,
+        "equipo": "CLUB LOMAS DEL MIRADOR",
+        "pj": 15,
         "g": 7,
-        "e": 1,
-        "p": 5,
-        "pts": 28
+        "e": 4,
+        "p": 4,
+        "pts": 33
       },
       {
         "posicion": 8,
-        "equipo": "JUVENTUD DE LINIERS",
-        "pj": 14,
-        "g": 5,
-        "e": 3,
-        "p": 6,
-        "pts": 27
+        "equipo": "RIO DE LA PLATA ''1''",
+        "pj": 15,
+        "g": 6,
+        "e": 4,
+        "p": 5,
+        "pts": 31
       },
       {
         "posicion": 9,
-        "equipo": "RIO DE LA PLATA ''1''",
-        "pj": 13,
+        "equipo": "SOCIAL LYNCH",
+        "pj": 14,
+        "g": 6,
+        "e": 3,
+        "p": 5,
+        "pts": 29
+      },
+      {
+        "posicion": 10,
+        "equipo": "JUVENTUD DE LINIERS",
+        "pj": 15,
         "g": 5,
         "e": 3,
-        "p": 5,
-        "pts": 26
+        "p": 7,
+        "pts": 28
       },
       {
-        "posicion": 10,
-        "equipo": "SOCIAL LYNCH",
-        "pj": 12,
+        "posicion": 11,
+        "equipo": "DEPORTIVO RIESTRA",
+        "pj": 15,
         "g": 4,
-        "e": 3,
-        "p": 5,
-        "pts": 23
+        "e": 4,
+        "p": 7,
+        "pts": 27
       },
       {
-        "posicion": 10,
+        "posicion": 12,
         "equipo": "CLUB ATLETICO SAN TELMO",
-        "pj": 14,
+        "pj": 15,
         "g": 4,
         "e": 1,
-        "p": 9,
-        "pts": 23
+        "p": 10,
+        "pts": 24
       },
       {
-        "posicion": 10,
-        "equipo": "DEPORTIVO RIESTRA",
-        "pj": 13,
-        "g": 3,
-        "e": 4,
-        "p": 6,
-        "pts": 23
-      },
-      {
-        "posicion": 13,
+        "posicion": 12,
         "equipo": "C. S. y D. MORAN",
-        "pj": 13,
+        "pj": 15,
         "g": 3,
         "e": 3,
-        "p": 7,
-        "pts": 22
+        "p": 9,
+        "pts": 24
+      },
+      {
+        "posicion": 14,
+        "equipo": "ESTRADA 1",
+        "pj": 15,
+        "g": 3,
+        "e": 1,
+        "p": 10,
+        "pts": 21
       },
       {
         "posicion": 14,
         "equipo": "AGRONOMIA CENTRAL",
-        "pj": 14,
+        "pj": 15,
         "g": 2,
         "e": 2,
-        "p": 10,
-        "pts": 20
-      },
-      {
-        "posicion": 15,
-        "equipo": "ESTRADA 1",
-        "pj": 13,
-        "g": 3,
-        "e": 0,
-        "p": 9,
-        "pts": 18
+        "p": 11,
+        "pts": 21
       }
     ],
     "2015": [
       {
         "posicion": 1,
+        "equipo": "ESTRADA 1",
+        "pj": 15,
+        "g": 13,
+        "e": 0,
+        "p": 2,
+        "pts": 41
+      },
+      {
+        "posicion": 1,
         "equipo": "CIENCIA Y LABOR",
-        "pj": 14,
-        "g": 11,
+        "pj": 15,
+        "g": 12,
         "e": 2,
         "p": 1,
-        "pts": 38
+        "pts": 41
       },
       {
-        "posicion": 2,
-        "equipo": "ESTRADA 1",
-        "pj": 13,
-        "g": 11,
-        "e": 0,
-        "p": 2,
-        "pts": 35
-      },
-      {
-        "posicion": 2,
+        "posicion": 3,
         "equipo": "CLUB LOMAS DEL MIRADOR",
-        "pj": 13,
-        "g": 11,
+        "pj": 14,
+        "g": 12,
         "e": 0,
         "p": 2,
-        "pts": 35
+        "pts": 38
       },
       {
         "posicion": 4,
         "equipo": "JUVENTUD DE LINIERS",
-        "pj": 14,
-        "g": 9,
+        "pj": 15,
+        "g": 10,
         "e": 1,
         "p": 4,
-        "pts": 33
+        "pts": 36
       },
       {
         "posicion": 5,
         "equipo": "COMU",
-        "pj": 14,
-        "g": 8,
+        "pj": 15,
+        "g": 9,
         "e": 1,
         "p": 5,
-        "pts": 31
+        "pts": 34
       },
       {
         "posicion": 6,
         "equipo": "RIO DE LA PLATA ''1''",
-        "pj": 13,
-        "g": 7,
+        "pj": 15,
+        "g": 8,
         "e": 1,
-        "p": 5,
-        "pts": 28
+        "p": 6,
+        "pts": 32
       },
       {
         "posicion": 7,
+        "equipo": "RACING CLUB 2",
+        "pj": 14,
+        "g": 8,
+        "e": 0,
+        "p": 6,
+        "pts": 30
+      },
+      {
+        "posicion": 7,
+        "equipo": "MIRIÑAQUE",
+        "pj": 15,
+        "g": 6,
+        "e": 3,
+        "p": 6,
+        "pts": 30
+      },
+      {
+        "posicion": 9,
         "equipo": "DEPORTIVO RIESTRA",
-        "pj": 13,
+        "pj": 15,
         "g": 6,
         "e": 2,
-        "p": 5,
+        "p": 7,
+        "pts": 29
+      },
+      {
+        "posicion": 10,
+        "equipo": "CLUB ATLETICO SAN TELMO",
+        "pj": 15,
+        "g": 5,
+        "e": 2,
+        "p": 8,
         "pts": 27
       },
       {
-        "posicion": 8,
-        "equipo": "RACING CLUB 2",
-        "pj": 12,
-        "g": 7,
-        "e": 0,
-        "p": 5,
+        "posicion": 11,
+        "equipo": "AGRONOMIA CENTRAL",
+        "pj": 15,
+        "g": 5,
+        "e": 1,
+        "p": 9,
         "pts": 26
       },
       {
-        "posicion": 9,
-        "equipo": "CLUB ATLETICO SAN TELMO",
+        "posicion": 12,
+        "equipo": "ESTRELLA DEL OESTE",
         "pj": 14,
-        "g": 5,
-        "e": 1,
-        "p": 8,
-        "pts": 25
-      },
-      {
-        "posicion": 9,
-        "equipo": "MIRIÑAQUE",
-        "pj": 13,
         "g": 5,
         "e": 2,
         "p": 6,
         "pts": 25
       },
       {
-        "posicion": 11,
-        "equipo": "ESTRELLA DEL OESTE",
-        "pj": 13,
-        "g": 5,
-        "e": 2,
-        "p": 5,
-        "pts": 24
-      },
-      {
-        "posicion": 12,
-        "equipo": "AGRONOMIA CENTRAL",
+        "posicion": 13,
+        "equipo": "SOCIAL LYNCH",
         "pj": 14,
         "g": 4,
         "e": 1,
@@ -1071,29 +1080,20 @@
       {
         "posicion": 13,
         "equipo": "ALL BOYS \"A\"",
-        "pj": 13,
+        "pj": 15,
         "g": 3,
         "e": 2,
-        "p": 8,
-        "pts": 21
-      },
-      {
-        "posicion": 14,
-        "equipo": "SOCIAL LYNCH",
-        "pj": 12,
-        "g": 3,
-        "e": 1,
-        "p": 8,
-        "pts": 19
+        "p": 10,
+        "pts": 23
       },
       {
         "posicion": 15,
         "equipo": "C. S. y D. MORAN",
-        "pj": 13,
+        "pj": 15,
         "g": 3,
         "e": 0,
-        "p": 9,
-        "pts": 18
+        "p": 11,
+        "pts": 20
       }
     ]
   },

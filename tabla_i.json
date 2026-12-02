@@ -3,146 +3,146 @@
     {
       "posicion": 1,
       "equipo": "MARCHIGIANA",
-      "pj": 98,
-      "g": 58,
-      "e": 11,
+      "pj": 105,
+      "g": 63,
+      "e": 13,
       "p": 29,
-      "pts": 225
+      "pts": 244
+    },
+    {
+      "posicion": 2,
+      "equipo": "C.A. HURACAN",
+      "pj": 105,
+      "g": 73,
+      "e": 5,
+      "p": 12,
+      "pts": 241
     },
     {
       "posicion": 2,
       "equipo": "EL TREBOL F. C.",
-      "pj": 91,
-      "g": 59,
-      "e": 6,
-      "p": 26,
-      "pts": 215
-    },
-    {
-      "posicion": 3,
-      "equipo": "LOS ANDES",
-      "pj": 91,
-      "g": 57,
+      "pj": 105,
+      "g": 64,
       "e": 8,
-      "p": 25,
-      "pts": 212
+      "p": 33,
+      "pts": 241
     },
     {
       "posicion": 4,
-      "equipo": "C.A. HURACAN",
-      "pj": 91,
-      "g": 63,
-      "e": 4,
-      "p": 11,
-      "pts": 208
+      "equipo": "LOS ANDES",
+      "pj": 105,
+      "g": 62,
+      "e": 9,
+      "p": 33,
+      "pts": 237
     },
     {
       "posicion": 5,
-      "equipo": "LOMAS BLANCO",
-      "pj": 98,
-      "g": 50,
-      "e": 7,
-      "p": 41,
-      "pts": 205
-    },
-    {
-      "posicion": 6,
       "equipo": "LA MARCA",
-      "pj": 91,
-      "g": 52,
-      "e": 6,
-      "p": 33,
-      "pts": 201
+      "pj": 105,
+      "g": 58,
+      "e": 7,
+      "p": 40,
+      "pts": 228
     },
     {
       "posicion": 6,
       "equipo": "AÑASCO",
-      "pj": 98,
-      "g": 47,
+      "pj": 105,
+      "g": 51,
       "e": 9,
-      "p": 42,
-      "pts": 201
+      "p": 45,
+      "pts": 216
+    },
+    {
+      "posicion": 7,
+      "equipo": "LOMAS BLANCO",
+      "pj": 105,
+      "g": 51,
+      "e": 8,
+      "p": 46,
+      "pts": 215
     },
     {
       "posicion": 8,
       "equipo": "LUJAN DE LOS PATRIOTAS",
-      "pj": 98,
-      "g": 44,
+      "pj": 105,
+      "g": 47,
       "e": 10,
-      "p": 44,
-      "pts": 196
+      "p": 48,
+      "pts": 209
+    },
+    {
+      "posicion": 9,
+      "equipo": "SOLDATI 32 F. C.",
+      "pj": 105,
+      "g": 45,
+      "e": 9,
+      "p": 51,
+      "pts": 204
     },
     {
       "posicion": 9,
       "equipo": "FATIMA",
-      "pj": 98,
-      "g": 38,
-      "e": 11,
+      "pj": 105,
+      "g": 43,
+      "e": 13,
       "p": 49,
-      "pts": 185
-    },
-    {
-      "posicion": 10,
-      "equipo": "LIGA FOMENTO VILLA MITRE",
-      "pj": 97,
-      "g": 38,
-      "e": 11,
-      "p": 48,
-      "pts": 184
+      "pts": 204
     },
     {
       "posicion": 11,
-      "equipo": "K. A. C.",
-      "pj": 98,
-      "g": 37,
-      "e": 9,
-      "p": 51,
-      "pts": 180
+      "equipo": "LIGA FOMENTO VILLA MITRE",
+      "pj": 104,
+      "g": 40,
+      "e": 11,
+      "p": 53,
+      "pts": 195
     },
     {
       "posicion": 12,
-      "equipo": "LUGANO TENNIS CLUB",
-      "pj": 98,
-      "g": 36,
+      "equipo": "K. A. C.",
+      "pj": 105,
+      "g": 40,
       "e": 9,
-      "p": 51,
-      "pts": 177
+      "p": 55,
+      "pts": 193
     },
     {
       "posicion": 13,
-      "equipo": "CLUB CIENCIA Y LABOR",
-      "pj": 98,
-      "g": 28,
-      "e": 14,
-      "p": 56,
-      "pts": 168
+      "equipo": "LUGANO TENNIS CLUB",
+      "pj": 105,
+      "g": 40,
+      "e": 9,
+      "p": 54,
+      "pts": 192
     },
     {
       "posicion": 14,
-      "equipo": "SOLDATI 32 F. C.",
-      "pj": 84,
-      "g": 34,
-      "e": 8,
-      "p": 42,
-      "pts": 160
+      "equipo": "CLUB CIENCIA Y LABOR",
+      "pj": 105,
+      "g": 31,
+      "e": 14,
+      "p": 60,
+      "pts": 181
     },
     {
       "posicion": 15,
       "equipo": "VILLA REAL ROJO",
-      "pj": 97,
-      "g": 31,
-      "e": 6,
-      "p": 41,
-      "pts": 146
+      "pj": 104,
+      "g": 34,
+      "e": 7,
+      "p": 42,
+      "pts": 158
     },
     {
       "posicion": 16,
       "equipo": "ALL BOYS \"B\"",
-      "pj": 98,
+      "pj": 105,
       "g": 21,
-      "e": 7,
-      "p": 67,
-      "pts": 144
+      "e": 9,
+      "p": 71,
+      "pts": 152
     }
   ],
   "categorias": {
@@ -150,115 +150,115 @@
       {
         "posicion": 1,
         "equipo": "LUJAN DE LOS PATRIOTAS",
-        "pj": 14,
-        "g": 13,
+        "pj": 15,
+        "g": 14,
         "e": 1,
         "p": 0,
-        "pts": 41
+        "pts": 44
       },
       {
         "posicion": 2,
         "equipo": "LA MARCA",
-        "pj": 13,
-        "g": 11,
+        "pj": 15,
+        "g": 13,
         "e": 2,
         "p": 0,
-        "pts": 37
+        "pts": 43
       },
       {
-        "posicion": 2,
+        "posicion": 3,
         "equipo": "LOMAS BLANCO",
-        "pj": 14,
-        "g": 11,
+        "pj": 15,
+        "g": 12,
         "e": 1,
         "p": 2,
-        "pts": 37
+        "pts": 40
       },
       {
         "posicion": 4,
         "equipo": "AÑASCO",
-        "pj": 14,
-        "g": 10,
+        "pj": 15,
+        "g": 11,
         "e": 2,
         "p": 2,
-        "pts": 36
+        "pts": 39
       },
       {
         "posicion": 5,
         "equipo": "FATIMA",
-        "pj": 14,
-        "g": 8,
+        "pj": 15,
+        "g": 9,
         "e": 3,
         "p": 3,
-        "pts": 33
+        "pts": 36
       },
       {
         "posicion": 6,
-        "equipo": "K. A. C.",
-        "pj": 14,
-        "g": 7,
+        "equipo": "LOS ANDES",
+        "pj": 15,
+        "g": 8,
         "e": 1,
-        "p": 6,
-        "pts": 29
+        "p": 5,
+        "pts": 31
       },
       {
-        "posicion": 7,
+        "posicion": 6,
         "equipo": "LIGA FOMENTO VILLA MITRE",
-        "pj": 14,
-        "g": 6,
+        "pj": 15,
+        "g": 7,
         "e": 2,
         "p": 6,
-        "pts": 28
+        "pts": 31
       },
       {
         "posicion": 8,
+        "equipo": "K. A. C.",
+        "pj": 15,
+        "g": 7,
+        "e": 1,
+        "p": 7,
+        "pts": 30
+      },
+      {
+        "posicion": 9,
         "equipo": "MARCHIGIANA",
-        "pj": 14,
+        "pj": 15,
+        "g": 6,
+        "e": 2,
+        "p": 7,
+        "pts": 29
+      },
+      {
+        "posicion": 10,
+        "equipo": "EL TREBOL F. C.",
+        "pj": 15,
         "g": 6,
         "e": 1,
+        "p": 8,
+        "pts": 28
+      },
+      {
+        "posicion": 11,
+        "equipo": "CLUB CIENCIA Y LABOR",
+        "pj": 15,
+        "g": 4,
+        "e": 4,
         "p": 7,
         "pts": 27
       },
       {
-        "posicion": 9,
-        "equipo": "CLUB CIENCIA Y LABOR",
-        "pj": 14,
-        "g": 4,
-        "e": 4,
-        "p": 6,
+        "posicion": 12,
+        "equipo": "LUGANO TENNIS CLUB",
+        "pj": 15,
+        "g": 5,
+        "e": 1,
+        "p": 9,
         "pts": 26
       },
       {
-        "posicion": 10,
-        "equipo": "LOS ANDES",
-        "pj": 13,
-        "g": 6,
-        "e": 1,
-        "p": 5,
-        "pts": 25
-      },
-      {
-        "posicion": 10,
-        "equipo": "LUGANO TENNIS CLUB",
-        "pj": 14,
-        "g": 5,
-        "e": 1,
-        "p": 8,
-        "pts": 25
-      },
-      {
-        "posicion": 12,
-        "equipo": "EL TREBOL F. C.",
-        "pj": 13,
-        "g": 5,
-        "e": 0,
-        "p": 8,
-        "pts": 23
-      },
-      {
-        "posicion": 12,
+        "posicion": 13,
         "equipo": "ALL BOYS \"B\"",
-        "pj": 14,
+        "pj": 15,
         "g": 4,
         "e": 1,
         "p": 9,
@@ -267,16 +267,16 @@
       {
         "posicion": 14,
         "equipo": "SOLDATI 32 F. C.",
-        "pj": 12,
+        "pj": 15,
         "g": 2,
         "e": 0,
-        "p": 10,
-        "pts": 16
+        "p": 13,
+        "pts": 19
       },
       {
         "posicion": 15,
         "equipo": "C.A. HURACAN",
-        "pj": 13,
+        "pj": 15,
         "g": 0,
         "e": 0,
         "p": 0,
@@ -285,7 +285,7 @@
       {
         "posicion": 15,
         "equipo": "VILLA REAL ROJO",
-        "pj": 14,
+        "pj": 15,
         "g": 0,
         "e": 0,
         "p": 0,
@@ -295,581 +295,581 @@
     "2013": [
       {
         "posicion": 1,
-        "equipo": "AÑASCO",
-        "pj": 14,
-        "g": 12,
-        "e": 0,
-        "p": 2,
-        "pts": 38
-      },
-      {
-        "posicion": 2,
         "equipo": "SOLDATI 32 F. C.",
-        "pj": 12,
-        "g": 11,
+        "pj": 15,
+        "g": 14,
         "e": 0,
         "p": 1,
-        "pts": 34
+        "pts": 43
       },
       {
         "posicion": 2,
-        "equipo": "LUJAN DE LOS PATRIOTAS",
-        "pj": 14,
-        "g": 9,
+        "equipo": "AÑASCO",
+        "pj": 15,
+        "g": 13,
+        "e": 0,
+        "p": 2,
+        "pts": 41
+      },
+      {
+        "posicion": 3,
+        "equipo": "C.A. HURACAN",
+        "pj": 15,
+        "g": 11,
         "e": 2,
-        "p": 3,
-        "pts": 34
+        "p": 2,
+        "pts": 39
       },
       {
         "posicion": 4,
-        "equipo": "C.A. HURACAN",
-        "pj": 13,
-        "g": 9,
+        "equipo": "LUJAN DE LOS PATRIOTAS",
+        "pj": 15,
+        "g": 10,
         "e": 2,
-        "p": 2,
-        "pts": 33
+        "p": 3,
+        "pts": 37
       },
       {
         "posicion": 5,
         "equipo": "VILLA REAL ROJO",
-        "pj": 14,
-        "g": 8,
+        "pj": 15,
+        "g": 9,
         "e": 2,
         "p": 4,
-        "pts": 32
+        "pts": 35
       },
       {
         "posicion": 6,
-        "equipo": "LIGA FOMENTO VILLA MITRE",
-        "pj": 14,
-        "g": 7,
-        "e": 3,
-        "p": 4,
-        "pts": 31
-      },
-      {
-        "posicion": 7,
         "equipo": "FATIMA",
-        "pj": 14,
-        "g": 8,
+        "pj": 15,
+        "g": 9,
         "e": 0,
         "p": 6,
-        "pts": 30
+        "pts": 33
+      },
+      {
+        "posicion": 6,
+        "equipo": "LA MARCA",
+        "pj": 15,
+        "g": 8,
+        "e": 2,
+        "p": 5,
+        "pts": 33
       },
       {
         "posicion": 8,
-        "equipo": "LA MARCA",
-        "pj": 13,
+        "equipo": "LIGA FOMENTO VILLA MITRE",
+        "pj": 15,
         "g": 7,
-        "e": 2,
-        "p": 4,
-        "pts": 29
+        "e": 3,
+        "p": 5,
+        "pts": 32
       },
       {
         "posicion": 9,
         "equipo": "EL TREBOL F. C.",
-        "pj": 13,
+        "pj": 15,
         "g": 7,
         "e": 0,
-        "p": 6,
-        "pts": 27
+        "p": 8,
+        "pts": 29
       },
       {
-        "posicion": 10,
-        "equipo": "LOS ANDES",
-        "pj": 13,
-        "g": 6,
-        "e": 1,
-        "p": 6,
-        "pts": 26
-      },
-      {
-        "posicion": 10,
+        "posicion": 9,
         "equipo": "MARCHIGIANA",
-        "pj": 14,
-        "g": 5,
+        "pj": 15,
+        "g": 6,
         "e": 2,
         "p": 7,
-        "pts": 26
+        "pts": 29
+      },
+      {
+        "posicion": 11,
+        "equipo": "LOS ANDES",
+        "pj": 15,
+        "g": 6,
+        "e": 1,
+        "p": 8,
+        "pts": 28
       },
       {
         "posicion": 12,
         "equipo": "LOMAS BLANCO",
-        "pj": 14,
+        "pj": 15,
         "g": 3,
         "e": 2,
-        "p": 9,
-        "pts": 22
+        "p": 10,
+        "pts": 23
       },
       {
         "posicion": 13,
         "equipo": "K. A. C.",
-        "pj": 14,
+        "pj": 15,
         "g": 4,
         "e": 0,
-        "p": 9,
-        "pts": 21
+        "p": 10,
+        "pts": 22
       },
       {
         "posicion": 14,
         "equipo": "ALL BOYS \"B\"",
-        "pj": 14,
+        "pj": 15,
         "g": 3,
         "e": 1,
-        "p": 9,
-        "pts": 20
+        "p": 10,
+        "pts": 21
       },
       {
         "posicion": 15,
         "equipo": "CLUB CIENCIA Y LABOR",
-        "pj": 14,
+        "pj": 15,
         "g": 0,
         "e": 1,
-        "p": 13,
-        "pts": 15
+        "p": 14,
+        "pts": 16
       },
       {
         "posicion": 16,
         "equipo": "LUGANO TENNIS CLUB",
-        "pj": 14,
+        "pj": 15,
         "g": 1,
         "e": 0,
-        "p": 11,
-        "pts": 14
+        "p": 12,
+        "pts": 15
       }
     ],
     "2018": [
       {
         "posicion": 1,
         "equipo": "C.A. HURACAN",
-        "pj": 13,
-        "g": 11,
+        "pj": 15,
+        "g": 13,
         "e": 1,
         "p": 1,
-        "pts": 36
+        "pts": 42
       },
       {
         "posicion": 2,
-        "equipo": "LOS ANDES",
-        "pj": 13,
-        "g": 10,
-        "e": 2,
+        "equipo": "SOLDATI 32 F. C.",
+        "pj": 15,
+        "g": 11,
+        "e": 3,
         "p": 1,
-        "pts": 35
+        "pts": 40
       },
       {
         "posicion": 3,
         "equipo": "LA MARCA",
-        "pj": 13,
-        "g": 10,
-        "e": 1,
+        "pj": 15,
+        "g": 11,
+        "e": 2,
         "p": 2,
-        "pts": 34
+        "pts": 39
       },
       {
         "posicion": 3,
-        "equipo": "LOMAS BLANCO",
-        "pj": 14,
-        "g": 9,
+        "equipo": "LOS ANDES",
+        "pj": 15,
+        "g": 11,
         "e": 2,
-        "p": 3,
-        "pts": 34
-      },
-      {
-        "posicion": 5,
-        "equipo": "SOLDATI 32 F. C.",
-        "pj": 12,
-        "g": 9,
-        "e": 2,
-        "p": 1,
-        "pts": 32
+        "p": 2,
+        "pts": 39
       },
       {
         "posicion": 5,
         "equipo": "MARCHIGIANA",
-        "pj": 14,
-        "g": 8,
+        "pj": 15,
+        "g": 9,
         "e": 2,
         "p": 4,
-        "pts": 32
+        "pts": 35
+      },
+      {
+        "posicion": 5,
+        "equipo": "LOMAS BLANCO",
+        "pj": 15,
+        "g": 9,
+        "e": 2,
+        "p": 4,
+        "pts": 35
       },
       {
         "posicion": 7,
         "equipo": "FATIMA",
-        "pj": 14,
+        "pj": 15,
         "g": 7,
-        "e": 3,
+        "e": 4,
         "p": 4,
-        "pts": 31
+        "pts": 33
       },
       {
         "posicion": 8,
         "equipo": "EL TREBOL F. C.",
-        "pj": 13,
+        "pj": 15,
         "g": 6,
         "e": 3,
-        "p": 4,
-        "pts": 28
+        "p": 6,
+        "pts": 30
+      },
+      {
+        "posicion": 9,
+        "equipo": "ALL BOYS \"B\"",
+        "pj": 15,
+        "g": 5,
+        "e": 2,
+        "p": 8,
+        "pts": 27
       },
       {
         "posicion": 9,
         "equipo": "K. A. C.",
-        "pj": 14,
+        "pj": 15,
         "g": 5,
         "e": 2,
-        "p": 7,
-        "pts": 26
-      },
-      {
-        "posicion": 10,
-        "equipo": "ALL BOYS \"B\"",
-        "pj": 14,
-        "g": 5,
-        "e": 1,
         "p": 8,
-        "pts": 25
+        "pts": 27
       },
       {
         "posicion": 11,
         "equipo": "LIGA FOMENTO VILLA MITRE",
-        "pj": 14,
+        "pj": 15,
         "g": 3,
         "e": 3,
-        "p": 8,
-        "pts": 23
-      },
-      {
-        "posicion": 12,
-        "equipo": "AÑASCO",
-        "pj": 14,
-        "g": 2,
-        "e": 3,
         "p": 9,
-        "pts": 21
+        "pts": 24
       },
       {
-        "posicion": 12,
+        "posicion": 11,
         "equipo": "LUGANO TENNIS CLUB",
-        "pj": 14,
-        "g": 2,
+        "pj": 15,
+        "g": 3,
         "e": 3,
         "p": 9,
-        "pts": 21
+        "pts": 24
       },
       {
-        "posicion": 12,
-        "equipo": "LUJAN DE LOS PATRIOTAS",
-        "pj": 14,
+        "posicion": 13,
+        "equipo": "AÑASCO",
+        "pj": 15,
         "g": 2,
         "e": 3,
-        "p": 9,
-        "pts": 21
-      },
-      {
-        "posicion": 15,
-        "equipo": "VILLA REAL ROJO",
-        "pj": 14,
-        "g": 2,
-        "e": 1,
         "p": 10,
-        "pts": 18
+        "pts": 22
+      },
+      {
+        "posicion": 13,
+        "equipo": "LUJAN DE LOS PATRIOTAS",
+        "pj": 15,
+        "g": 2,
+        "e": 3,
+        "p": 10,
+        "pts": 22
       },
       {
         "posicion": 15,
         "equipo": "CLUB CIENCIA Y LABOR",
-        "pj": 14,
-        "g": 1,
+        "pj": 15,
+        "g": 2,
         "e": 2,
         "p": 11,
-        "pts": 18
+        "pts": 21
+      },
+      {
+        "posicion": 16,
+        "equipo": "VILLA REAL ROJO",
+        "pj": 15,
+        "g": 2,
+        "e": 1,
+        "p": 11,
+        "pts": 19
       }
     ],
     "2014": [
       {
         "posicion": 1,
         "equipo": "EL TREBOL F. C.",
-        "pj": 13,
-        "g": 12,
-        "e": 1,
+        "pj": 15,
+        "g": 13,
+        "e": 2,
         "p": 0,
-        "pts": 38
+        "pts": 43
       },
       {
         "posicion": 2,
         "equipo": "LOS ANDES",
-        "pj": 13,
-        "g": 12,
-        "e": 0,
+        "pj": 15,
+        "g": 13,
+        "e": 1,
         "p": 1,
-        "pts": 37
+        "pts": 42
       },
       {
         "posicion": 3,
         "equipo": "LUGANO TENNIS CLUB",
-        "pj": 14,
-        "g": 10,
+        "pj": 15,
+        "g": 11,
         "e": 1,
         "p": 3,
+        "pts": 38
+      },
+      {
+        "posicion": 4,
+        "equipo": "C.A. HURACAN",
+        "pj": 15,
+        "g": 10,
+        "e": 0,
+        "p": 5,
         "pts": 35
       },
       {
-        "posicion": 4,
+        "posicion": 5,
         "equipo": "MARCHIGIANA",
-        "pj": 14,
+        "pj": 15,
         "g": 8,
-        "e": 2,
+        "e": 3,
         "p": 4,
-        "pts": 32
+        "pts": 34
       },
       {
-        "posicion": 4,
+        "posicion": 5,
         "equipo": "VILLA REAL ROJO",
-        "pj": 14,
+        "pj": 15,
         "g": 8,
-        "e": 2,
+        "e": 3,
         "p": 4,
-        "pts": 32
-      },
-      {
-        "posicion": 6,
-        "equipo": "C.A. HURACAN",
-        "pj": 13,
-        "g": 9,
-        "e": 0,
-        "p": 4,
-        "pts": 31
+        "pts": 34
       },
       {
         "posicion": 7,
         "equipo": "K. A. C.",
-        "pj": 14,
-        "g": 7,
+        "pj": 15,
+        "g": 8,
         "e": 2,
         "p": 5,
-        "pts": 30
+        "pts": 33
       },
       {
         "posicion": 8,
         "equipo": "LOMAS BLANCO",
-        "pj": 14,
+        "pj": 15,
         "g": 7,
         "e": 0,
-        "p": 7,
-        "pts": 28
+        "p": 8,
+        "pts": 29
       },
       {
         "posicion": 9,
+        "equipo": "SOLDATI 32 F. C.",
+        "pj": 15,
+        "g": 6,
+        "e": 1,
+        "p": 8,
+        "pts": 28
+      },
+      {
+        "posicion": 10,
         "equipo": "FATIMA",
-        "pj": 14,
-        "g": 5,
+        "pj": 15,
+        "g": 6,
         "e": 0,
         "p": 9,
+        "pts": 27
+      },
+      {
+        "posicion": 11,
+        "equipo": "LA MARCA",
+        "pj": 15,
+        "g": 5,
+        "e": 0,
+        "p": 10,
+        "pts": 25
+      },
+      {
+        "posicion": 12,
+        "equipo": "LUJAN DE LOS PATRIOTAS",
+        "pj": 15,
+        "g": 4,
+        "e": 1,
+        "p": 10,
         "pts": 24
       },
       {
-        "posicion": 10,
-        "equipo": "LA MARCA",
-        "pj": 13,
-        "g": 5,
-        "e": 0,
-        "p": 8,
-        "pts": 23
-      },
-      {
-        "posicion": 10,
-        "equipo": "LUJAN DE LOS PATRIOTAS",
-        "pj": 14,
-        "g": 4,
-        "e": 1,
-        "p": 9,
-        "pts": 23
-      },
-      {
-        "posicion": 10,
+        "posicion": 12,
         "equipo": "LIGA FOMENTO VILLA MITRE",
-        "pj": 14,
+        "pj": 15,
         "g": 4,
         "e": 1,
-        "p": 9,
-        "pts": 23
-      },
-      {
-        "posicion": 13,
-        "equipo": "AÑASCO",
-        "pj": 14,
-        "g": 4,
-        "e": 0,
         "p": 10,
-        "pts": 22
+        "pts": 24
       },
       {
         "posicion": 14,
-        "equipo": "SOLDATI 32 F. C.",
-        "pj": 12,
-        "g": 4,
-        "e": 1,
-        "p": 7,
-        "pts": 21
-      },
-      {
-        "posicion": 15,
         "equipo": "CLUB CIENCIA Y LABOR",
-        "pj": 14,
-        "g": 3,
+        "pj": 15,
+        "g": 4,
         "e": 0,
         "p": 11,
-        "pts": 20
+        "pts": 23
+      },
+      {
+        "posicion": 14,
+        "equipo": "AÑASCO",
+        "pj": 15,
+        "g": 4,
+        "e": 0,
+        "p": 11,
+        "pts": 23
       },
       {
         "posicion": 16,
         "equipo": "ALL BOYS \"B\"",
-        "pj": 14,
+        "pj": 15,
         "g": 1,
         "e": 1,
-        "p": 11,
-        "pts": 16
+        "p": 12,
+        "pts": 17
       }
     ],
     "2017": [
       {
         "posicion": 1,
         "equipo": "C.A. HURACAN",
-        "pj": 13,
-        "g": 13,
+        "pj": 15,
+        "g": 15,
         "e": 0,
         "p": 0,
+        "pts": 45
+      },
+      {
+        "posicion": 2,
+        "equipo": "LA MARCA",
+        "pj": 15,
+        "g": 12,
+        "e": 0,
+        "p": 3,
         "pts": 39
       },
       {
         "posicion": 2,
         "equipo": "MARCHIGIANA",
-        "pj": 14,
-        "g": 11,
+        "pj": 15,
+        "g": 12,
         "e": 0,
         "p": 3,
-        "pts": 36
-      },
-      {
-        "posicion": 2,
-        "equipo": "LOMAS BLANCO",
-        "pj": 14,
-        "g": 11,
-        "e": 0,
-        "p": 3,
-        "pts": 36
+        "pts": 39
       },
       {
         "posicion": 4,
-        "equipo": "LA MARCA",
-        "pj": 13,
+        "equipo": "LOMAS BLANCO",
+        "pj": 15,
         "g": 11,
         "e": 0,
-        "p": 2,
-        "pts": 35
+        "p": 4,
+        "pts": 37
       },
       {
         "posicion": 5,
         "equipo": "K. A. C.",
-        "pj": 14,
-        "g": 9,
+        "pj": 15,
+        "g": 10,
         "e": 1,
         "p": 4,
-        "pts": 33
+        "pts": 36
       },
       {
         "posicion": 6,
         "equipo": "LOS ANDES",
-        "pj": 13,
-        "g": 8,
+        "pj": 15,
+        "g": 9,
         "e": 1,
-        "p": 4,
-        "pts": 30
+        "p": 5,
+        "pts": 34
       },
       {
         "posicion": 6,
         "equipo": "EL TREBOL F. C.",
-        "pj": 13,
-        "g": 8,
+        "pj": 15,
+        "g": 9,
         "e": 1,
-        "p": 4,
-        "pts": 30
+        "p": 5,
+        "pts": 34
       },
       {
         "posicion": 8,
         "equipo": "CLUB CIENCIA Y LABOR",
-        "pj": 14,
+        "pj": 15,
         "g": 6,
         "e": 2,
-        "p": 6,
-        "pts": 28
+        "p": 7,
+        "pts": 29
       },
       {
         "posicion": 9,
         "equipo": "LUJAN DE LOS PATRIOTAS",
-        "pj": 14,
-        "g": 5,
+        "pj": 15,
+        "g": 6,
         "e": 0,
         "p": 9,
-        "pts": 24
-      },
-      {
-        "posicion": 9,
-        "equipo": "LIGA FOMENTO VILLA MITRE",
-        "pj": 14,
-        "g": 5,
-        "e": 0,
-        "p": 9,
-        "pts": 24
-      },
-      {
-        "posicion": 9,
-        "equipo": "ALL BOYS \"B\"",
-        "pj": 14,
-        "g": 4,
-        "e": 2,
-        "p": 8,
-        "pts": 24
+        "pts": 27
       },
       {
         "posicion": 9,
         "equipo": "AÑASCO",
-        "pj": 14,
-        "g": 4,
+        "pj": 15,
+        "g": 5,
         "e": 2,
         "p": 8,
-        "pts": 24
+        "pts": 27
+      },
+      {
+        "posicion": 11,
+        "equipo": "ALL BOYS \"B\"",
+        "pj": 15,
+        "g": 4,
+        "e": 3,
+        "p": 8,
+        "pts": 26
+      },
+      {
+        "posicion": 12,
+        "equipo": "LIGA FOMENTO VILLA MITRE",
+        "pj": 15,
+        "g": 5,
+        "e": 0,
+        "p": 10,
+        "pts": 25
       },
       {
         "posicion": 13,
         "equipo": "LUGANO TENNIS CLUB",
-        "pj": 14,
+        "pj": 15,
         "g": 4,
         "e": 1,
-        "p": 9,
-        "pts": 23
+        "p": 10,
+        "pts": 24
       },
       {
-        "posicion": 14,
+        "posicion": 13,
         "equipo": "FATIMA",
-        "pj": 14,
+        "pj": 15,
         "g": 3,
-        "e": 2,
+        "e": 3,
         "p": 9,
-        "pts": 22
+        "pts": 24
       },
       {
         "posicion": 15,
         "equipo": "SOLDATI 32 F. C.",
-        "pj": 12,
-        "g": 1,
+        "pj": 15,
+        "g": 2,
         "e": 0,
-        "p": 11,
-        "pts": 14
+        "p": 13,
+        "pts": 19
       },
       {
         "posicion": 16,
         "equipo": "VILLA REAL ROJO",
-        "pj": 14,
+        "pj": 15,
         "g": 0,
         "e": 0,
         "p": 12,
@@ -880,292 +880,292 @@
       {
         "posicion": 1,
         "equipo": "EL TREBOL F. C.",
-        "pj": 13,
+        "pj": 15,
+        "g": 13,
+        "e": 1,
+        "p": 1,
+        "pts": 42
+      },
+      {
+        "posicion": 2,
+        "equipo": "C.A. HURACAN",
+        "pj": 15,
         "g": 12,
         "e": 1,
-        "p": 0,
-        "pts": 38
+        "p": 2,
+        "pts": 40
       },
       {
         "posicion": 2,
         "equipo": "LIGA FOMENTO VILLA MITRE",
-        "pj": 14,
-        "g": 11,
+        "pj": 15,
+        "g": 12,
         "e": 1,
         "p": 2,
-        "pts": 37
-      },
-      {
-        "posicion": 3,
-        "equipo": "AÑASCO",
-        "pj": 14,
-        "g": 10,
-        "e": 1,
-        "p": 3,
-        "pts": 35
+        "pts": 40
       },
       {
         "posicion": 4,
-        "equipo": "C.A. HURACAN",
-        "pj": 13,
-        "g": 10,
+        "equipo": "AÑASCO",
+        "pj": 15,
+        "g": 11,
         "e": 1,
-        "p": 2,
-        "pts": 34
+        "p": 3,
+        "pts": 38
       },
       {
         "posicion": 5,
         "equipo": "MARCHIGIANA",
-        "pj": 14,
-        "g": 9,
+        "pj": 15,
+        "g": 10,
         "e": 1,
         "p": 4,
-        "pts": 33
+        "pts": 36
       },
       {
         "posicion": 6,
         "equipo": "CLUB CIENCIA Y LABOR",
-        "pj": 14,
+        "pj": 15,
         "g": 7,
         "e": 3,
-        "p": 4,
-        "pts": 31
+        "p": 5,
+        "pts": 32
       },
       {
-        "posicion": 7,
-        "equipo": "LUJAN DE LOS PATRIOTAS",
-        "pj": 14,
+        "posicion": 6,
+        "equipo": "LUGANO TENNIS CLUB",
+        "pj": 15,
         "g": 7,
-        "e": 2,
+        "e": 3,
         "p": 5,
-        "pts": 30
+        "pts": 32
       },
       {
         "posicion": 8,
-        "equipo": "LUGANO TENNIS CLUB",
-        "pj": 14,
-        "g": 6,
-        "e": 3,
-        "p": 5,
-        "pts": 29
+        "equipo": "LUJAN DE LOS PATRIOTAS",
+        "pj": 15,
+        "g": 7,
+        "e": 2,
+        "p": 6,
+        "pts": 31
       },
       {
         "posicion": 9,
         "equipo": "LOS ANDES",
-        "pj": 13,
+        "pj": 15,
         "g": 6,
         "e": 1,
-        "p": 6,
-        "pts": 26
+        "p": 8,
+        "pts": 28
       },
       {
-        "posicion": 10,
+        "posicion": 9,
         "equipo": "K. A. C.",
-        "pj": 14,
-        "g": 5,
+        "pj": 15,
+        "g": 6,
         "e": 1,
         "p": 8,
-        "pts": 25
+        "pts": 28
       },
       {
         "posicion": 11,
         "equipo": "VILLA REAL ROJO",
-        "pj": 14,
-        "g": 5,
+        "pj": 15,
+        "g": 6,
         "e": 1,
         "p": 7,
-        "pts": 24
+        "pts": 27
       },
       {
-        "posicion": 12,
+        "posicion": 11,
+        "equipo": "SOLDATI 32 F. C.",
+        "pj": 15,
+        "g": 5,
+        "e": 2,
+        "p": 8,
+        "pts": 27
+      },
+      {
+        "posicion": 13,
         "equipo": "FATIMA",
-        "pj": 14,
-        "g": 4,
+        "pj": 15,
+        "g": 5,
         "e": 0,
         "p": 10,
-        "pts": 22
-      },
-      {
-        "posicion": 12,
-        "equipo": "SOLDATI 32 F. C.",
-        "pj": 12,
-        "g": 4,
-        "e": 2,
-        "p": 6,
-        "pts": 22
+        "pts": 25
       },
       {
         "posicion": 14,
         "equipo": "LA MARCA",
-        "pj": 13,
+        "pj": 15,
         "g": 3,
         "e": 0,
-        "p": 10,
-        "pts": 19
+        "p": 12,
+        "pts": 21
       },
       {
         "posicion": 15,
         "equipo": "ALL BOYS \"B\"",
-        "pj": 14,
+        "pj": 15,
         "g": 0,
         "e": 1,
-        "p": 13,
-        "pts": 15
+        "p": 14,
+        "pts": 16
       },
       {
         "posicion": 15,
         "equipo": "LOMAS BLANCO",
-        "pj": 14,
+        "pj": 15,
         "g": 0,
         "e": 1,
-        "p": 13,
-        "pts": 15
+        "p": 14,
+        "pts": 16
       }
     ],
     "2015": [
       {
         "posicion": 1,
         "equipo": "MARCHIGIANA",
-        "pj": 14,
-        "g": 11,
+        "pj": 15,
+        "g": 12,
         "e": 3,
         "p": 0,
-        "pts": 39
+        "pts": 42
       },
       {
         "posicion": 2,
         "equipo": "C.A. HURACAN",
-        "pj": 13,
-        "g": 11,
-        "e": 0,
+        "pj": 15,
+        "g": 12,
+        "e": 1,
         "p": 2,
+        "pts": 40
+      },
+      {
+        "posicion": 3,
+        "equipo": "EL TREBOL F. C.",
+        "pj": 15,
+        "g": 10,
+        "e": 0,
+        "p": 5,
         "pts": 35
       },
       {
         "posicion": 3,
         "equipo": "LOMAS BLANCO",
-        "pj": 14,
+        "pj": 15,
         "g": 9,
-        "e": 1,
+        "e": 2,
         "p": 4,
-        "pts": 33
+        "pts": 35
       },
       {
         "posicion": 3,
         "equipo": "LOS ANDES",
-        "pj": 13,
+        "pj": 15,
         "g": 9,
         "e": 2,
-        "p": 2,
+        "p": 4,
+        "pts": 35
+      },
+      {
+        "posicion": 6,
+        "equipo": "LUGANO TENNIS CLUB",
+        "pj": 15,
+        "g": 9,
+        "e": 0,
+        "p": 6,
         "pts": 33
       },
       {
-        "posicion": 5,
-        "equipo": "EL TREBOL F. C.",
-        "pj": 13,
+        "posicion": 6,
+        "equipo": "CLUB CIENCIA Y LABOR",
+        "pj": 15,
+        "g": 8,
+        "e": 2,
+        "p": 5,
+        "pts": 33
+      },
+      {
+        "posicion": 8,
+        "equipo": "VILLA REAL ROJO",
+        "pj": 14,
         "g": 9,
         "e": 0,
         "p": 4,
         "pts": 31
       },
       {
-        "posicion": 6,
-        "equipo": "LUGANO TENNIS CLUB",
-        "pj": 14,
-        "g": 8,
-        "e": 0,
-        "p": 6,
-        "pts": 30
-      },
-      {
-        "posicion": 6,
-        "equipo": "CLUB CIENCIA Y LABOR",
-        "pj": 14,
-        "g": 7,
-        "e": 2,
-        "p": 5,
-        "pts": 30
-      },
-      {
-        "posicion": 8,
-        "equipo": "VILLA REAL ROJO",
-        "pj": 13,
-        "g": 8,
-        "e": 0,
-        "p": 4,
+        "posicion": 9,
+        "equipo": "LA MARCA",
+        "pj": 15,
+        "g": 6,
+        "e": 1,
+        "p": 8,
         "pts": 28
       },
       {
         "posicion": 9,
-        "equipo": "AÑASCO",
-        "pj": 14,
+        "equipo": "SOLDATI 32 F. C.",
+        "pj": 15,
         "g": 5,
-        "e": 1,
-        "p": 8,
-        "pts": 25
-      },
-      {
-        "posicion": 10,
-        "equipo": "LA MARCA",
-        "pj": 13,
-        "g": 5,
-        "e": 1,
+        "e": 3,
         "p": 7,
-        "pts": 24
+        "pts": 28
       },
       {
         "posicion": 11,
-        "equipo": "LUJAN DE LOS PATRIOTAS",
-        "pj": 14,
-        "g": 4,
+        "equipo": "AÑASCO",
+        "pj": 15,
+        "g": 5,
         "e": 1,
         "p": 9,
-        "pts": 23
+        "pts": 26
       },
       {
         "posicion": 11,
         "equipo": "FATIMA",
-        "pj": 14,
-        "g": 3,
+        "pj": 15,
+        "g": 4,
         "e": 3,
         "p": 8,
-        "pts": 23
+        "pts": 26
       },
       {
         "posicion": 13,
+        "equipo": "LUJAN DE LOS PATRIOTAS",
+        "pj": 15,
+        "g": 4,
+        "e": 1,
+        "p": 10,
+        "pts": 24
+      },
+      {
+        "posicion": 14,
         "equipo": "ALL BOYS \"B\"",
-        "pj": 14,
+        "pj": 15,
         "g": 4,
         "e": 0,
-        "p": 9,
-        "pts": 21
-      },
-      {
-        "posicion": 13,
-        "equipo": "SOLDATI 32 F. C.",
-        "pj": 12,
-        "g": 3,
-        "e": 3,
-        "p": 6,
-        "pts": 21
+        "p": 10,
+        "pts": 22
       },
       {
         "posicion": 15,
         "equipo": "LIGA FOMENTO VILLA MITRE",
-        "pj": 13,
+        "pj": 14,
         "g": 2,
         "e": 1,
-        "p": 10,
-        "pts": 18
+        "p": 11,
+        "pts": 19
       },
       {
         "posicion": 16,
         "equipo": "K. A. C.",
-        "pj": 14,
+        "pj": 15,
         "g": 0,
         "e": 2,
-        "p": 12,
-        "pts": 16
+        "p": 13,
+        "pts": 17
       }
     ]
   },

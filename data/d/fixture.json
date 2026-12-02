@@ -182,8 +182,8 @@
     "visitante": "JUVENTUD DE LINIERS",
     "condicion": "Local",
     "horario": null,
-    "estado": "sin_resultado_publicado",
+    "estado": "verificado",
     "torneo": "clausura-2026",
-    "estado_fuente": "Pendiente"
+    "estado_fuente": "Verificado"
   }
 ]

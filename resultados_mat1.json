@@ -468,6 +468,42 @@
         "torneo": "clausura-2026"
       }
     ],
+    "F15": [
+      {
+        "fecha_id": "F15",
+        "fecha": "Fecha 15 - 14 de Noviembre",
+        "local": "LOS ALBOS",
+        "visitante": "CLUB LA PATERNAL",
+        "pj_local": 5,
+        "pj_visitante": 5,
+        "pts_local": 8,
+        "pts_visitante": 12,
+        "resultados": {
+          "2013": {
+            "local": "2",
+            "visitante": "3"
+          },
+          "2014/15": {
+            "local": "5",
+            "visitante": "3"
+          },
+          "2016/17": {
+            "local": "1",
+            "visitante": "1"
+          },
+          "2018/19": {
+            "local": "0",
+            "visitante": "2"
+          },
+          "2020/21/22": {
+            "local": "1",
+            "visitante": "3"
+          }
+        },
+        "estado": "Verificado",
+        "torneo": "clausura-2026"
+      }
+    ],
     "F3": [
       {
         "fecha_id": "F3",

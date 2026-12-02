@@ -3,146 +3,146 @@
     {
       "posicion": 1,
       "equipo": "SP. PEREYRA",
-      "pj": 84,
-      "g": 52,
-      "e": 12,
+      "pj": 90,
+      "g": 57,
+      "e": 13,
       "p": 20,
-      "pts": 200
+      "pts": 217
     },
     {
       "posicion": 2,
       "equipo": "CE. F. F. LA INDEPENDENCIA",
-      "pj": 84,
-      "g": 50,
-      "e": 10,
+      "pj": 90,
+      "g": 55,
+      "e": 11,
       "p": 24,
-      "pts": 194
+      "pts": 211
     },
     {
       "posicion": 3,
-      "equipo": "C. A. ESTUDIANTES",
-      "pj": 84,
-      "g": 49,
-      "e": 10,
+      "equipo": "C. A. ATLANTA",
+      "pj": 90,
+      "g": 52,
+      "e": 13,
       "p": 25,
-      "pts": 192
+      "pts": 207
+    },
+    {
+      "posicion": 4,
+      "equipo": "C. A. ESTUDIANTES",
+      "pj": 90,
+      "g": 53,
+      "e": 10,
+      "p": 27,
+      "pts": 206
     },
     {
       "posicion": 4,
       "equipo": "ALMAFUERTE FUTBOL CLUB",
-      "pj": 84,
-      "g": 47,
+      "pj": 90,
+      "g": 52,
       "e": 12,
-      "p": 25,
-      "pts": 190
-    },
-    {
-      "posicion": 5,
-      "equipo": "LOS CARASUCIAS",
-      "pj": 84,
-      "g": 45,
-      "e": 14,
-      "p": 25,
-      "pts": 188
+      "p": 26,
+      "pts": 206
     },
     {
       "posicion": 6,
-      "equipo": "C. A. ATLANTA",
-      "pj": 78,
-      "g": 45,
-      "e": 11,
-      "p": 22,
-      "pts": 179
+      "equipo": "V. L. N.",
+      "pj": 90,
+      "g": 51,
+      "e": 13,
+      "p": 26,
+      "pts": 205
     },
     {
       "posicion": 7,
-      "equipo": "V. L. N.",
-      "pj": 78,
-      "g": 44,
-      "e": 11,
-      "p": 23,
-      "pts": 177
+      "equipo": "LOS CARASUCIAS",
+      "pj": 90,
+      "g": 47,
+      "e": 16,
+      "p": 27,
+      "pts": 200
     },
     {
       "posicion": 8,
-      "equipo": "COMPLEJO COSTAS CELESTE",
-      "pj": 84,
-      "g": 34,
-      "e": 11,
-      "p": 39,
-      "pts": 163
+      "equipo": "CICLON FORTIN",
+      "pj": 90,
+      "g": 39,
+      "e": 12,
+      "p": 37,
+      "pts": 178
     },
     {
       "posicion": 9,
-      "equipo": "EL TIFON DE BOYACA",
-      "pj": 84,
-      "g": 32,
-      "e": 13,
-      "p": 39,
-      "pts": 161
+      "equipo": "COMPLEJO COSTAS CELESTE",
+      "pj": 90,
+      "g": 37,
+      "e": 11,
+      "p": 42,
+      "pts": 175
     },
     {
       "posicion": 10,
-      "equipo": "ALL BOYS",
-      "pj": 84,
-      "g": 32,
-      "e": 11,
-      "p": 40,
-      "pts": 158
+      "equipo": "EL TIFON DE BOYACA",
+      "pj": 90,
+      "g": 35,
+      "e": 13,
+      "p": 42,
+      "pts": 173
     },
     {
       "posicion": 11,
-      "equipo": "CICLON FORTIN",
-      "pj": 78,
-      "g": 35,
+      "equipo": "ALL BOYS",
+      "pj": 90,
+      "g": 34,
       "e": 11,
-      "p": 30,
-      "pts": 157
+      "p": 44,
+      "pts": 168
     },
     {
       "posicion": 12,
-      "equipo": "ALVEAR",
-      "pj": 84,
-      "g": 23,
-      "e": 11,
-      "p": 49,
-      "pts": 140
+      "equipo": "EROS",
+      "pj": 90,
+      "g": 25,
+      "e": 9,
+      "p": 56,
+      "pts": 149
     },
     {
       "posicion": 13,
-      "equipo": "EROS",
-      "pj": 84,
+      "equipo": "ALVEAR",
+      "pj": 90,
       "g": 23,
-      "e": 8,
-      "p": 53,
-      "pts": 138
+      "e": 12,
+      "p": 54,
+      "pts": 147
     },
     {
       "posicion": 14,
-      "equipo": "C. A. VERSAILLES BLANCO",
-      "pj": 84,
-      "g": 23,
-      "e": 5,
-      "p": 56,
-      "pts": 135
+      "equipo": "PARQUE PATRICIOS",
+      "pj": 90,
+      "g": 24,
+      "e": 8,
+      "p": 57,
+      "pts": 145
     },
     {
       "posicion": 15,
-      "equipo": "PARQUE PATRICIOS",
-      "pj": 78,
-      "g": 23,
-      "e": 7,
-      "p": 47,
-      "pts": 130
+      "equipo": "C. A. VERSAILLES BLANCO",
+      "pj": 90,
+      "g": 24,
+      "e": 5,
+      "p": 61,
+      "pts": 143
     },
     {
       "posicion": 16,
       "equipo": "HURACAN TIKI TIKI",
-      "pj": 84,
-      "g": 22,
+      "pj": 90,
+      "g": 25,
       "e": 5,
-      "p": 29,
-      "pts": 105
+      "p": 30,
+      "pts": 115
     }
   ],
   "categorias": {
@@ -150,142 +150,142 @@
       {
         "posicion": 1,
         "equipo": "SP. PEREYRA",
-        "pj": 14,
-        "g": 11,
+        "pj": 15,
+        "g": 12,
         "e": 2,
         "p": 1,
-        "pts": 38
+        "pts": 41
       },
       {
         "posicion": 2,
         "equipo": "ALMAFUERTE FUTBOL CLUB",
-        "pj": 14,
-        "g": 10,
+        "pj": 15,
+        "g": 11,
         "e": 3,
         "p": 1,
-        "pts": 37
+        "pts": 40
       },
       {
         "posicion": 3,
-        "equipo": "LOS CARASUCIAS",
-        "pj": 14,
-        "g": 10,
-        "e": 1,
-        "p": 3,
-        "pts": 35
+        "equipo": "CICLON FORTIN",
+        "pj": 15,
+        "g": 11,
+        "e": 2,
+        "p": 2,
+        "pts": 39
       },
       {
         "posicion": 4,
-        "equipo": "CICLON FORTIN",
-        "pj": 13,
-        "g": 9,
-        "e": 2,
-        "p": 2,
-        "pts": 33
+        "equipo": "LOS CARASUCIAS",
+        "pj": 15,
+        "g": 11,
+        "e": 1,
+        "p": 3,
+        "pts": 38
       },
       {
         "posicion": 5,
         "equipo": "ALL BOYS",
-        "pj": 14,
-        "g": 8,
+        "pj": 15,
+        "g": 9,
         "e": 2,
         "p": 4,
-        "pts": 32
+        "pts": 35
       },
       {
         "posicion": 6,
         "equipo": "C. A. ATLANTA",
-        "pj": 13,
+        "pj": 15,
         "g": 9,
         "e": 0,
-        "p": 4,
-        "pts": 31
+        "p": 6,
+        "pts": 33
       },
       {
-        "posicion": 7,
-        "equipo": "CE. F. F. LA INDEPENDENCIA",
-        "pj": 14,
-        "g": 8,
+        "posicion": 6,
+        "equipo": "PARQUE PATRICIOS",
+        "pj": 15,
+        "g": 9,
         "e": 0,
         "p": 6,
-        "pts": 30
+        "pts": 33
       },
       {
         "posicion": 8,
-        "equipo": "PARQUE PATRICIOS",
-        "pj": 13,
+        "equipo": "CE. F. F. LA INDEPENDENCIA",
+        "pj": 15,
         "g": 8,
-        "e": 0,
-        "p": 5,
-        "pts": 29
+        "e": 1,
+        "p": 6,
+        "pts": 32
       },
       {
         "posicion": 9,
         "equipo": "EROS",
-        "pj": 14,
-        "g": 6,
+        "pj": 15,
+        "g": 7,
         "e": 1,
         "p": 7,
-        "pts": 27
+        "pts": 30
       },
       {
-        "posicion": 9,
+        "posicion": 10,
         "equipo": "C. A. ESTUDIANTES",
-        "pj": 14,
+        "pj": 15,
         "g": 6,
         "e": 1,
-        "p": 7,
-        "pts": 27
+        "p": 8,
+        "pts": 28
       },
       {
-        "posicion": 11,
+        "posicion": 10,
         "equipo": "ALVEAR",
-        "pj": 14,
+        "pj": 15,
         "g": 6,
-        "e": 0,
+        "e": 1,
         "p": 8,
-        "pts": 26
+        "pts": 28
       },
       {
         "posicion": 12,
         "equipo": "V. L. N.",
-        "pj": 13,
+        "pj": 15,
         "g": 6,
         "e": 0,
-        "p": 7,
-        "pts": 25
+        "p": 9,
+        "pts": 27
       },
       {
         "posicion": 13,
         "equipo": "COMPLEJO COSTAS CELESTE",
-        "pj": 14,
-        "g": 3,
+        "pj": 15,
+        "g": 4,
         "e": 0,
         "p": 11,
-        "pts": 20
+        "pts": 23
       },
       {
         "posicion": 14,
         "equipo": "EL TIFON DE BOYACA",
-        "pj": 14,
+        "pj": 15,
         "g": 2,
         "e": 0,
-        "p": 12,
-        "pts": 18
+        "p": 13,
+        "pts": 19
       },
       {
         "posicion": 14,
         "equipo": "C. A. VERSAILLES BLANCO",
-        "pj": 14,
+        "pj": 15,
         "g": 2,
         "e": 0,
-        "p": 12,
-        "pts": 18
+        "p": 13,
+        "pts": 19
       },
       {
         "posicion": 16,
         "equipo": "HURACAN TIKI TIKI",
-        "pj": 14,
+        "pj": 15,
         "g": 0,
         "e": 0,
         "p": 0,
@@ -295,98 +295,107 @@
     "2014": [
       {
         "posicion": 1,
-        "equipo": "COMPLEJO COSTAS CELESTE",
-        "pj": 14,
-        "g": 10,
-        "e": 4,
-        "p": 0,
-        "pts": 38
-      },
-      {
-        "posicion": 2,
         "equipo": "V. L. N.",
-        "pj": 13,
-        "g": 10,
+        "pj": 15,
+        "g": 12,
         "e": 2,
         "p": 1,
-        "pts": 35
+        "pts": 41
+      },
+      {
+        "posicion": 1,
+        "equipo": "COMPLEJO COSTAS CELESTE",
+        "pj": 15,
+        "g": 11,
+        "e": 4,
+        "p": 0,
+        "pts": 41
       },
       {
         "posicion": 3,
-        "equipo": "SP. PEREYRA",
-        "pj": 14,
+        "equipo": "C. A. ATLANTA",
+        "pj": 15,
         "g": 10,
-        "e": 0,
-        "p": 4,
-        "pts": 34
+        "e": 3,
+        "p": 2,
+        "pts": 38
       },
       {
         "posicion": 4,
-        "equipo": "C. A. ATLANTA",
-        "pj": 13,
-        "g": 8,
-        "e": 3,
-        "p": 2,
-        "pts": 32
-      },
-      {
-        "posicion": 5,
-        "equipo": "C. A. ESTUDIANTES",
-        "pj": 14,
-        "g": 8,
-        "e": 1,
-        "p": 5,
-        "pts": 31
+        "equipo": "SP. PEREYRA",
+        "pj": 15,
+        "g": 11,
+        "e": 0,
+        "p": 4,
+        "pts": 37
       },
       {
         "posicion": 5,
         "equipo": "CE. F. F. LA INDEPENDENCIA",
-        "pj": 14,
-        "g": 8,
+        "pj": 15,
+        "g": 9,
         "e": 1,
         "p": 5,
-        "pts": 31
+        "pts": 34
       },
       {
         "posicion": 5,
         "equipo": "ALL BOYS",
-        "pj": 14,
-        "g": 7,
+        "pj": 15,
+        "g": 8,
         "e": 3,
         "p": 4,
-        "pts": 31
+        "pts": 34
+      },
+      {
+        "posicion": 7,
+        "equipo": "C. A. ESTUDIANTES",
+        "pj": 15,
+        "g": 8,
+        "e": 1,
+        "p": 6,
+        "pts": 32
       },
       {
         "posicion": 8,
         "equipo": "LOS CARASUCIAS",
-        "pj": 14,
+        "pj": 15,
         "g": 6,
         "e": 4,
-        "p": 4,
-        "pts": 30
+        "p": 5,
+        "pts": 31
       },
       {
         "posicion": 9,
         "equipo": "EL TIFON DE BOYACA",
-        "pj": 14,
-        "g": 6,
+        "pj": 15,
+        "g": 7,
         "e": 1,
         "p": 7,
-        "pts": 27
+        "pts": 30
       },
       {
         "posicion": 9,
         "equipo": "ALMAFUERTE FUTBOL CLUB",
-        "pj": 14,
-        "g": 5,
+        "pj": 15,
+        "g": 6,
         "e": 3,
         "p": 6,
-        "pts": 27
+        "pts": 30
       },
       {
         "posicion": 11,
         "equipo": "HURACAN TIKI TIKI",
-        "pj": 14,
+        "pj": 15,
+        "g": 5,
+        "e": 0,
+        "p": 10,
+        "pts": 25
+      },
+      {
+        "posicion": 12,
+        "equipo": "CICLON FORTIN",
+        "pj": 15,
         "g": 5,
         "e": 0,
         "p": 9,
@@ -395,627 +404,618 @@
       {
         "posicion": 12,
         "equipo": "EROS",
-        "pj": 14,
+        "pj": 15,
         "g": 4,
         "e": 1,
-        "p": 9,
-        "pts": 23
+        "p": 10,
+        "pts": 24
       },
       {
-        "posicion": 13,
-        "equipo": "CICLON FORTIN",
-        "pj": 13,
-        "g": 5,
-        "e": 0,
-        "p": 7,
-        "pts": 22
-      },
-      {
-        "posicion": 13,
+        "posicion": 14,
         "equipo": "ALVEAR",
-        "pj": 14,
+        "pj": 15,
         "g": 3,
         "e": 2,
-        "p": 9,
-        "pts": 22
+        "p": 10,
+        "pts": 23
       },
       {
         "posicion": 15,
         "equipo": "PARQUE PATRICIOS",
-        "pj": 13,
+        "pj": 15,
         "g": 2,
         "e": 0,
-        "p": 11,
-        "pts": 17
+        "p": 13,
+        "pts": 19
       },
       {
         "posicion": 16,
         "equipo": "C. A. VERSAILLES BLANCO",
-        "pj": 14,
+        "pj": 15,
         "g": 0,
         "e": 1,
-        "p": 13,
-        "pts": 15
+        "p": 14,
+        "pts": 16
       }
     ],
     "2015": [
       {
         "posicion": 1,
         "equipo": "CE. F. F. LA INDEPENDENCIA",
-        "pj": 14,
-        "g": 13,
+        "pj": 15,
+        "g": 14,
         "e": 1,
         "p": 0,
-        "pts": 41
+        "pts": 44
       },
       {
         "posicion": 2,
         "equipo": "SP. PEREYRA",
-        "pj": 14,
-        "g": 11,
+        "pj": 15,
+        "g": 12,
         "e": 1,
         "p": 2,
-        "pts": 37
+        "pts": 40
       },
       {
         "posicion": 3,
         "equipo": "V. L. N.",
-        "pj": 13,
-        "g": 10,
-        "e": 1,
+        "pj": 15,
+        "g": 11,
+        "e": 2,
         "p": 2,
-        "pts": 34
+        "pts": 39
       },
       {
-        "posicion": 3,
+        "posicion": 4,
         "equipo": "ALMAFUERTE FUTBOL CLUB",
-        "pj": 14,
-        "g": 10,
+        "pj": 15,
+        "g": 11,
         "e": 0,
         "p": 4,
-        "pts": 34
+        "pts": 37
       },
       {
         "posicion": 5,
         "equipo": "EL TIFON DE BOYACA",
-        "pj": 14,
-        "g": 9,
+        "pj": 15,
+        "g": 10,
         "e": 1,
         "p": 4,
-        "pts": 33
+        "pts": 36
       },
       {
         "posicion": 5,
         "equipo": "C. A. ESTUDIANTES",
-        "pj": 14,
-        "g": 8,
+        "pj": 15,
+        "g": 9,
         "e": 3,
         "p": 3,
-        "pts": 33
+        "pts": 36
       },
       {
         "posicion": 7,
         "equipo": "C. A. ATLANTA",
-        "pj": 13,
-        "g": 7,
-        "e": 3,
+        "pj": 15,
+        "g": 8,
+        "e": 4,
         "p": 3,
-        "pts": 30
+        "pts": 35
       },
       {
         "posicion": 8,
         "equipo": "CICLON FORTIN",
-        "pj": 13,
+        "pj": 15,
         "g": 6,
         "e": 3,
-        "p": 4,
-        "pts": 28
+        "p": 6,
+        "pts": 30
       },
       {
         "posicion": 8,
         "equipo": "LOS CARASUCIAS",
-        "pj": 14,
+        "pj": 15,
         "g": 6,
-        "e": 2,
+        "e": 3,
         "p": 6,
-        "pts": 28
+        "pts": 30
       },
       {
         "posicion": 10,
         "equipo": "HURACAN TIKI TIKI",
-        "pj": 14,
-        "g": 5,
+        "pj": 15,
+        "g": 6,
         "e": 2,
         "p": 7,
-        "pts": 26
+        "pts": 29
       },
       {
         "posicion": 11,
         "equipo": "ALL BOYS",
-        "pj": 14,
+        "pj": 15,
         "g": 3,
         "e": 1,
+        "p": 11,
+        "pts": 22
+      },
+      {
+        "posicion": 11,
+        "equipo": "EROS",
+        "pj": 15,
+        "g": 2,
+        "e": 3,
         "p": 10,
+        "pts": 22
+      },
+      {
+        "posicion": 13,
+        "equipo": "C. A. VERSAILLES BLANCO",
+        "pj": 15,
+        "g": 2,
+        "e": 2,
+        "p": 11,
         "pts": 21
       },
       {
-        "posicion": 12,
-        "equipo": "C. A. VERSAILLES BLANCO",
-        "pj": 14,
-        "g": 2,
-        "e": 2,
-        "p": 10,
-        "pts": 20
-      },
-      {
-        "posicion": 12,
-        "equipo": "EROS",
-        "pj": 14,
-        "g": 2,
-        "e": 2,
-        "p": 10,
-        "pts": 20
-      },
-      {
-        "posicion": 14,
+        "posicion": 13,
         "equipo": "PARQUE PATRICIOS",
-        "pj": 13,
+        "pj": 15,
         "g": 2,
         "e": 2,
-        "p": 9,
-        "pts": 19
+        "p": 11,
+        "pts": 21
       },
       {
-        "posicion": 14,
+        "posicion": 15,
         "equipo": "ALVEAR",
-        "pj": 14,
+        "pj": 15,
         "g": 1,
         "e": 3,
-        "p": 10,
-        "pts": 19
+        "p": 11,
+        "pts": 20
       },
       {
         "posicion": 16,
         "equipo": "COMPLEJO COSTAS CELESTE",
-        "pj": 14,
+        "pj": 15,
         "g": 1,
         "e": 1,
-        "p": 12,
-        "pts": 17
+        "p": 13,
+        "pts": 18
       }
     ],
     "2016": [
       {
         "posicion": 1,
+        "equipo": "C. A. ATLANTA",
+        "pj": 15,
+        "g": 12,
+        "e": 1,
+        "p": 2,
+        "pts": 40
+      },
+      {
+        "posicion": 1,
         "equipo": "LOS CARASUCIAS",
-        "pj": 14,
-        "g": 10,
+        "pj": 15,
+        "g": 11,
         "e": 3,
         "p": 1,
-        "pts": 37
+        "pts": 40
       },
       {
         "posicion": 1,
         "equipo": "C. A. ESTUDIANTES",
-        "pj": 14,
-        "g": 10,
+        "pj": 15,
+        "g": 11,
         "e": 3,
         "p": 1,
-        "pts": 37
-      },
-      {
-        "posicion": 3,
-        "equipo": "ALMAFUERTE FUTBOL CLUB",
-        "pj": 14,
-        "g": 9,
-        "e": 3,
-        "p": 2,
-        "pts": 35
+        "pts": 40
       },
       {
         "posicion": 4,
-        "equipo": "C. A. ATLANTA",
-        "pj": 13,
+        "equipo": "ALMAFUERTE FUTBOL CLUB",
+        "pj": 15,
         "g": 10,
-        "e": 1,
+        "e": 3,
         "p": 2,
-        "pts": 34
+        "pts": 38
       },
       {
         "posicion": 5,
         "equipo": "CICLON FORTIN",
-        "pj": 13,
-        "g": 8,
+        "pj": 15,
+        "g": 9,
         "e": 3,
-        "p": 2,
-        "pts": 32
+        "p": 3,
+        "pts": 36
       },
       {
         "posicion": 6,
         "equipo": "SP. PEREYRA",
-        "pj": 14,
+        "pj": 15,
+        "g": 8,
+        "e": 2,
+        "p": 5,
+        "pts": 33
+      },
+      {
+        "posicion": 7,
+        "equipo": "HURACAN TIKI TIKI",
+        "pj": 15,
+        "g": 8,
+        "e": 1,
+        "p": 6,
+        "pts": 32
+      },
+      {
+        "posicion": 8,
+        "equipo": "CE. F. F. LA INDEPENDENCIA",
+        "pj": 15,
+        "g": 6,
+        "e": 4,
+        "p": 5,
+        "pts": 31
+      },
+      {
+        "posicion": 9,
+        "equipo": "ALL BOYS",
+        "pj": 15,
         "g": 7,
         "e": 2,
         "p": 5,
         "pts": 30
       },
       {
-        "posicion": 7,
-        "equipo": "ALL BOYS",
-        "pj": 14,
-        "g": 7,
-        "e": 2,
-        "p": 4,
-        "pts": 29
-      },
-      {
-        "posicion": 7,
-        "equipo": "HURACAN TIKI TIKI",
-        "pj": 14,
-        "g": 7,
-        "e": 1,
+        "posicion": 10,
+        "equipo": "EL TIFON DE BOYACA",
+        "pj": 15,
+        "g": 5,
+        "e": 4,
         "p": 6,
         "pts": 29
       },
       {
-        "posicion": 9,
-        "equipo": "CE. F. F. LA INDEPENDENCIA",
-        "pj": 14,
-        "g": 5,
-        "e": 4,
-        "p": 5,
-        "pts": 28
-      },
-      {
-        "posicion": 9,
-        "equipo": "EL TIFON DE BOYACA",
-        "pj": 14,
-        "g": 5,
-        "e": 4,
-        "p": 5,
-        "pts": 28
-      },
-      {
         "posicion": 11,
         "equipo": "C. A. VERSAILLES BLANCO",
-        "pj": 14,
+        "pj": 15,
         "g": 5,
         "e": 1,
-        "p": 8,
-        "pts": 25
+        "p": 9,
+        "pts": 26
       },
       {
         "posicion": 12,
         "equipo": "ALVEAR",
-        "pj": 14,
+        "pj": 15,
         "g": 3,
         "e": 2,
-        "p": 9,
-        "pts": 22
+        "p": 10,
+        "pts": 23
       },
       {
         "posicion": 12,
         "equipo": "EROS",
-        "pj": 14,
+        "pj": 15,
         "g": 3,
         "e": 2,
-        "p": 9,
-        "pts": 22
+        "p": 10,
+        "pts": 23
       },
       {
         "posicion": 14,
         "equipo": "V. L. N.",
-        "pj": 13,
-        "g": 1,
+        "pj": 15,
+        "g": 2,
         "e": 3,
-        "p": 9,
-        "pts": 18
+        "p": 10,
+        "pts": 22
       },
       {
-        "posicion": 14,
+        "posicion": 15,
         "equipo": "COMPLEJO COSTAS CELESTE",
-        "pj": 14,
+        "pj": 15,
         "g": 1,
         "e": 2,
-        "p": 11,
-        "pts": 18
+        "p": 12,
+        "pts": 19
       },
       {
         "posicion": 16,
         "equipo": "PARQUE PATRICIOS",
-        "pj": 13,
+        "pj": 15,
         "g": 1,
         "e": 0,
-        "p": 12,
-        "pts": 15
+        "p": 14,
+        "pts": 17
       }
     ],
     "2017": [
       {
         "posicion": 1,
         "equipo": "CE. F. F. LA INDEPENDENCIA",
-        "pj": 14,
-        "g": 12,
+        "pj": 15,
+        "g": 13,
         "e": 1,
         "p": 1,
-        "pts": 39
+        "pts": 42
       },
       {
         "posicion": 2,
         "equipo": "C. A. VERSAILLES BLANCO",
-        "pj": 14,
-        "g": 11,
+        "pj": 15,
+        "g": 12,
         "e": 1,
         "p": 2,
-        "pts": 37
-      },
-      {
-        "posicion": 3,
-        "equipo": "ALVEAR",
-        "pj": 14,
-        "g": 7,
-        "e": 3,
-        "p": 4,
-        "pts": 31
+        "pts": 40
       },
       {
         "posicion": 3,
         "equipo": "V. L. N.",
-        "pj": 13,
-        "g": 7,
+        "pj": 15,
+        "g": 9,
         "e": 4,
         "p": 2,
-        "pts": 31
+        "pts": 37
       },
       {
-        "posicion": 3,
+        "posicion": 4,
+        "equipo": "C. A. ATLANTA",
+        "pj": 15,
+        "g": 9,
+        "e": 3,
+        "p": 3,
+        "pts": 36
+      },
+      {
+        "posicion": 5,
         "equipo": "PARQUE PATRICIOS",
-        "pj": 13,
+        "pj": 15,
         "g": 7,
-        "e": 4,
-        "p": 2,
-        "pts": 31
+        "e": 5,
+        "p": 3,
+        "pts": 34
       },
       {
         "posicion": 6,
-        "equipo": "C. A. ATLANTA",
-        "pj": 13,
+        "equipo": "ALVEAR",
+        "pj": 15,
         "g": 7,
         "e": 3,
-        "p": 3,
-        "pts": 30
+        "p": 5,
+        "pts": 32
       },
       {
         "posicion": 7,
-        "equipo": "COMPLEJO COSTAS CELESTE",
-        "pj": 14,
-        "g": 6,
-        "e": 3,
-        "p": 5,
-        "pts": 29
+        "equipo": "C. A. ESTUDIANTES",
+        "pj": 15,
+        "g": 8,
+        "e": 0,
+        "p": 7,
+        "pts": 31
       },
       {
         "posicion": 7,
         "equipo": "SP. PEREYRA",
-        "pj": 14,
+        "pj": 15,
         "g": 5,
-        "e": 5,
+        "e": 6,
         "p": 4,
+        "pts": 31
+      },
+      {
+        "posicion": 9,
+        "equipo": "COMPLEJO COSTAS CELESTE",
+        "pj": 15,
+        "g": 6,
+        "e": 3,
+        "p": 6,
+        "pts": 30
+      },
+      {
+        "posicion": 10,
+        "equipo": "HURACAN TIKI TIKI",
+        "pj": 15,
+        "g": 6,
+        "e": 2,
+        "p": 7,
         "pts": 29
       },
       {
-        "posicion": 9,
-        "equipo": "C. A. ESTUDIANTES",
-        "pj": 14,
-        "g": 7,
-        "e": 0,
-        "p": 7,
-        "pts": 28
-      },
-      {
-        "posicion": 9,
+        "posicion": 10,
         "equipo": "ALL BOYS",
-        "pj": 14,
+        "pj": 15,
         "g": 6,
         "e": 2,
-        "p": 6,
-        "pts": 28
-      },
-      {
-        "posicion": 11,
-        "equipo": "HURACAN TIKI TIKI",
-        "pj": 14,
-        "g": 5,
-        "e": 2,
         "p": 7,
-        "pts": 26
+        "pts": 29
       },
       {
         "posicion": 12,
         "equipo": "LOS CARASUCIAS",
-        "pj": 14,
+        "pj": 15,
         "g": 4,
         "e": 2,
-        "p": 8,
-        "pts": 24
+        "p": 9,
+        "pts": 25
       },
       {
         "posicion": 13,
         "equipo": "ALMAFUERTE FUTBOL CLUB",
-        "pj": 14,
+        "pj": 15,
         "g": 4,
         "e": 1,
-        "p": 9,
-        "pts": 23
+        "p": 10,
+        "pts": 24
       },
       {
-        "posicion": 14,
+        "posicion": 13,
         "equipo": "EL TIFON DE BOYACA",
-        "pj": 14,
-        "g": 2,
+        "pj": 15,
+        "g": 3,
         "e": 3,
         "p": 9,
-        "pts": 21
+        "pts": 24
       },
       {
         "posicion": 15,
         "equipo": "EROS",
-        "pj": 14,
+        "pj": 15,
         "g": 1,
         "e": 1,
-        "p": 12,
-        "pts": 17
+        "p": 13,
+        "pts": 18
       },
       {
         "posicion": 16,
         "equipo": "CICLON FORTIN",
-        "pj": 13,
+        "pj": 15,
         "g": 1,
         "e": 1,
-        "p": 10,
-        "pts": 15
+        "p": 12,
+        "pts": 17
       }
     ],
     "2018/19/20": [
       {
         "posicion": 1,
         "equipo": "COMPLEJO COSTAS CELESTE",
-        "pj": 14,
-        "g": 13,
+        "pj": 15,
+        "g": 14,
         "e": 1,
         "p": 0,
-        "pts": 41
+        "pts": 44
+      },
+      {
+        "posicion": 2,
+        "equipo": "V. L. N.",
+        "pj": 15,
+        "g": 11,
+        "e": 2,
+        "p": 2,
+        "pts": 39
       },
       {
         "posicion": 2,
         "equipo": "C. A. ESTUDIANTES",
-        "pj": 14,
-        "g": 10,
+        "pj": 15,
+        "g": 11,
         "e": 2,
         "p": 2,
+        "pts": 39
+      },
+      {
+        "posicion": 4,
+        "equipo": "ALMAFUERTE FUTBOL CLUB",
+        "pj": 15,
+        "g": 10,
+        "e": 2,
+        "p": 3,
+        "pts": 37
+      },
+      {
+        "posicion": 5,
+        "equipo": "LOS CARASUCIAS",
+        "pj": 15,
+        "g": 9,
+        "e": 3,
+        "p": 3,
         "pts": 36
       },
       {
-        "posicion": 3,
-        "equipo": "V. L. N.",
-        "pj": 13,
-        "g": 10,
-        "e": 1,
-        "p": 2,
-        "pts": 34
-      },
-      {
-        "posicion": 3,
-        "equipo": "ALMAFUERTE FUTBOL CLUB",
-        "pj": 14,
-        "g": 9,
-        "e": 2,
-        "p": 3,
-        "pts": 34
-      },
-      {
-        "posicion": 3,
-        "equipo": "LOS CARASUCIAS",
-        "pj": 14,
-        "g": 9,
-        "e": 2,
-        "p": 3,
-        "pts": 34
-      },
-      {
-        "posicion": 3,
-        "equipo": "EL TIFON DE BOYACA",
-        "pj": 14,
-        "g": 8,
-        "e": 4,
-        "p": 2,
-        "pts": 34
-      },
-      {
-        "posicion": 7,
+        "posicion": 6,
         "equipo": "SP. PEREYRA",
-        "pj": 14,
-        "g": 8,
+        "pj": 15,
+        "g": 9,
         "e": 2,
         "p": 4,
-        "pts": 32
+        "pts": 35
+      },
+      {
+        "posicion": 6,
+        "equipo": "EL TIFON DE BOYACA",
+        "pj": 15,
+        "g": 8,
+        "e": 4,
+        "p": 3,
+        "pts": 35
       },
       {
         "posicion": 8,
         "equipo": "EROS",
-        "pj": 14,
-        "g": 7,
+        "pj": 15,
+        "g": 8,
         "e": 1,
         "p": 6,
-        "pts": 29
+        "pts": 32
       },
       {
-        "posicion": 9,
+        "posicion": 8,
         "equipo": "CICLON FORTIN",
-        "pj": 13,
-        "g": 6,
-        "e": 2,
+        "pj": 15,
+        "g": 7,
+        "e": 3,
         "p": 5,
-        "pts": 27
+        "pts": 32
       },
       {
         "posicion": 10,
         "equipo": "CE. F. F. LA INDEPENDENCIA",
-        "pj": 14,
-        "g": 4,
+        "pj": 15,
+        "g": 5,
         "e": 3,
         "p": 7,
-        "pts": 25
+        "pts": 28
       },
       {
         "posicion": 11,
         "equipo": "C. A. ATLANTA",
-        "pj": 13,
+        "pj": 15,
         "g": 4,
-        "e": 1,
-        "p": 8,
-        "pts": 22
-      },
-      {
-        "posicion": 12,
-        "equipo": "C. A. VERSAILLES BLANCO",
-        "pj": 14,
-        "g": 3,
-        "e": 0,
-        "p": 11,
-        "pts": 20
+        "e": 2,
+        "p": 9,
+        "pts": 25
       },
       {
         "posicion": 12,
         "equipo": "ALVEAR",
-        "pj": 14,
+        "pj": 15,
         "g": 3,
         "e": 1,
-        "p": 9,
-        "pts": 20
+        "p": 10,
+        "pts": 21
       },
       {
-        "posicion": 14,
+        "posicion": 12,
+        "equipo": "C. A. VERSAILLES BLANCO",
+        "pj": 15,
+        "g": 3,
+        "e": 0,
+        "p": 12,
+        "pts": 21
+      },
+      {
+        "posicion": 12,
         "equipo": "PARQUE PATRICIOS",
-        "pj": 13,
+        "pj": 15,
         "g": 3,
         "e": 1,
-        "p": 8,
-        "pts": 19
+        "p": 10,
+        "pts": 21
       },
       {
         "posicion": 15,
         "equipo": "ALL BOYS",
-        "pj": 14,
+        "pj": 15,
         "g": 1,
         "e": 1,
-        "p": 12,
-        "pts": 17
+        "p": 13,
+        "pts": 18
       },
       {
         "posicion": 16,
         "equipo": "HURACAN TIKI TIKI",
-        "pj": 14,
+        "pj": 15,
         "g": 0,
         "e": 0,
         "p": 0,
