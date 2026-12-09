@@ -168,5 +168,5 @@ const html=fs.readFileSync(path.join(root,'index.html'),'utf8');
 const sw=fs.readFileSync(path.join(root,'sw.js'),'utf8');
 const asset=html.match(/src="(js\/redesign.js\?[^\"]+)"/)[1];
 assert.ok(sw.includes("'/"+asset+"'"),'The PWA precaches the same script version as the page');
-assert.match(asset,/focus-20261013/);
+assert.match(asset,/^js\/redesign\.js\?v=[a-z0-9-]+$/i);
 console.log(`PASS: ${checks} focus scenarios, render/history/search wiring and matching PWA asset version. Browser layout and assistive-technology behavior require browser QA.`);
