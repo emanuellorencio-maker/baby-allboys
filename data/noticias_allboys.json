@@ -1,50 +1,34 @@
 [
   {
     "id": 1,
-    "fecha": "2026-10-19",
-    "titulo": "¡Se realizó la 2ª Feria del Libro de Floresta!",
-    "resumen": "Nota oficial publicada por el Club Atletico All Boys: ¡Se realizó la 2ª Feria del Libro de Floresta!.",
-    "fuente": "Club Atletico All Boys",
-    "url": "https://caallboys.com.ar/2026/10/19/se-realizo-la-2a-feria-del-libro-de-floresta/"
+    "fecha": "2026-12-13",
+    "titulo": "All Boys salió campeón de futsal masculino en la Primera D",
+    "resumen": "El club celebró el título de su equipo de futsal masculino.",
+    "fuente": "Club Atlético All Boys",
+    "url": "https://caallboys.com.ar/2026/12/13/all-boys-campeon-de-la-primera-d-de-futsal-masculino/"
   },
   {
     "id": 2,
-    "fecha": "2026-10-18",
-    "titulo": "Goleada ante River Plate",
-    "resumen": "Nota oficial publicada por el Club Atletico All Boys: Goleada ante River Plate.",
-    "fuente": "Club Atletico All Boys",
-    "url": "https://caallboys.com.ar/2026/10/18/goleada-ante-river-plate/"
+    "fecha": "2026-12-11",
+    "titulo": "Alfredo Grelak asumió como DT de All Boys",
+    "resumen": "El club anunció al nuevo entrenador del primer equipo.",
+    "fuente": "Club Atlético All Boys",
+    "url": "https://caallboys.com.ar/2026/12/11/alfredo-grelak-nuevo-dt-de-all-boys/"
   },
   {
     "id": 3,
-    "fecha": "2026-10-17",
-    "titulo": "Triunfazo ante Dock Sud",
-    "resumen": "Nota oficial publicada por el Club Atletico All Boys: Triunfazo ante Dock Sud.",
-    "fuente": "Club Atletico All Boys",
-    "url": "https://caallboys.com.ar/2026/10/17/triunfazo-ante-dock-sud/"
+    "fecha": "2026-12-10",
+    "titulo": "Novedades sobre el predio Rocca",
+    "resumen": "El club comunicó el avance por el uso del predio en el barrio.",
+    "fuente": "Club Atlético All Boys",
+    "url": "https://caallboys.com.ar/2026/12/10/tenemos-nuevo-predio/"
   },
   {
     "id": 4,
-    "fecha": "2026-10-17",
-    "titulo": "Previa y Convocados para el Fecha 34 de la PN 2026",
-    "resumen": "Nota oficial publicada por el Club Atletico All Boys: Previa y Convocados para el Fecha 34 de la PN 2026.",
-    "fuente": "Club Atletico All Boys",
-    "url": "https://caallboys.com.ar/2026/10/17/previa-y-convocados-para-el-fecha-34-de-la-pn-2026/"
-  },
-  {
-    "id": 5,
-    "fecha": "2026-10-17",
-    "titulo": "No pudo en Rafaela y deberá buscar la remontada en Floresta",
-    "resumen": "Nota oficial publicada por el Club Atletico All Boys: No pudo en Rafaela y deberá buscar la remontada en Floresta.",
-    "fuente": "Club Atletico All Boys",
-    "url": "https://caallboys.com.ar/2026/10/17/no-pudo-en-rafaela-y-debera-buscar-la-remontada-en-floresta/"
-  },
-  {
-    "id": 6,
-    "fecha": "2026-10-16",
-    "titulo": "All Boys cayó ante Boca en las semifinales de la Copa Argentina",
-    "resumen": "Nota oficial publicada por el Club Atletico All Boys: All Boys cayó ante Boca en las semifinales de la Copa Argentina.",
-    "fuente": "Club Atletico All Boys",
-    "url": "https://caallboys.com.ar/2026/10/16/all-boys-cayo-ante-boca-en-las-semifinales-de-la-copa-argentina/"
+    "fecha": "2026-12-05",
+    "titulo": "Otra edición del Partido de las Estrellas",
+    "resumen": "El club compartió cómo se vivió la jornada.",
+    "fuente": "Club Atlético All Boys",
+    "url": "https://caallboys.com.ar/2026/12/05/se-realizo-una-nueva-jornada-del-partido-de-las-estrellas/"
   }
 ]
